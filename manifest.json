@@ -1,0 +1,20 @@
+{
+ "name": "Small Talk Daily",
+ "short_name": "Small Talk",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#E3F6E7",
+ "theme_color": "#1B9A4E",
+ "icons": [
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}

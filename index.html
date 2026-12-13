@@ -1,0 +1,481 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Small Talk"><meta name="theme-color" content="#1B9A4E"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png"><link rel="manifest" href="manifest.json"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style><title>Small Talk Daily</title></head><body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap">
+<style>
+/* Layout: one-column phone app. Sticky top bar, scrolling lesson body, fixed bottom Next bar. */
+:root{
+  --bg:#E3F6E7; --surface:#FFFFFF; --ink:#13301E; --muted:#4B6A56; --line:#C6E6CF;
+  --accent:#1B9A4E; --accent-ink:#FFFFFF; --accent-soft:#CDEFD8;
+  --good:#127A55; --good-soft:#DDF3E6; --bad:#C2412F; --bad-soft:#FBE4DF;
+  --you:#D3F1DC; --them:#FFFFFF;
+  --f-display:"Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+  --f-body:"Nunito Sans", -apple-system, "Segoe UI", system-ui, sans-serif;
+  --r:14px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0E2216; --surface:#15301F; --ink:#E9F7EE; --muted:#9FC2AC; --line:#25492F;
+  --accent:#4FDB86; --accent-ink:#06210F; --accent-soft:#1B4028;
+  --good:#7EE0B0; --good-soft:#173B2A; --bad:#F59C8C; --bad-soft:#3E2420;
+  --you:#1D4029; --them:#15301F; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#0E2216; --surface:#15301F; --ink:#E9F7EE; --muted:#9FC2AC; --line:#25492F;
+  --accent:#4FDB86; --accent-ink:#06210F; --accent-soft:#1B4028;
+  --good:#7EE0B0; --good-soft:#173B2A; --bad:#F59C8C; --bad-soft:#3E2420;
+  --you:#1D4029; --them:#15301F; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.5;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top, 0px);z-index:10;background:var(--bg)}
+.wrap{max-width:560px;margin:0 auto;padding-block:0 120px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.15}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,.opt:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ko{color:var(--muted);font-size:15px}
+body.no-ko .ko{display:none}
+.eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+
+/* top bar */
+.top{position:sticky;top:env(safe-area-inset-top, 0px);z-index:5;background:var(--bg);display:flex;align-items:center;gap:12px;padding-block:14px 10px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.top .grow{flex:1;min-width:0}
+.top h1{font-size:22px}
+.top .sub{font-size:14px;color:var(--muted)}
+.iconbtn{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px;font-weight:700;font-size:15px}
+.dots{display:flex;gap:6px;margin-top:8px}
+.dots i{flex:1;height:5px;border-radius:3px;background:var(--line)}
+.dots i.on{background:var(--accent)}
+
+/* home */
+.today{background:var(--accent);color:var(--accent-ink);border-radius:20px;padding:22px 20px;display:grid;gap:10px}
+.today .eyebrow{color:inherit;opacity:.8}
+.today h2{font-size:30px}
+.today p{margin:0;opacity:.92}
+.today .ko{color:inherit;opacity:.8}
+.big{display:block;width:100%;border:0;border-radius:999px;padding:15px 20px;font-weight:700;font-size:18px;background:var(--accent);color:var(--accent-ink)}
+.today .big{background:var(--accent-ink);color:var(--accent);margin-top:6px}
+.plan{display:flex;flex-wrap:wrap;gap:6px;font-size:14px}
+.plan span{border:1px solid currentColor;border-radius:999px;padding:2px 10px;opacity:.85}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 26px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+.stat b{font-family:var(--f-display);font-size:28px;display:block;font-variant-numeric:tabular-nums}
+.stat span{font-size:14px;color:var(--muted)}
+.list{display:grid;gap:0;border-top:1px solid var(--line);margin-top:10px}
+.row{display:flex;align-items:center;gap:14px;padding:14px 4px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;width:100%}
+.row .n{font-family:var(--f-display);font-weight:700;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--line);font-size:15px;flex:none;font-variant-numeric:tabular-nums}
+.row.done .n{background:var(--good);border-color:var(--good);color:var(--bg)}
+.row.today .n{border-color:var(--accent);color:var(--accent)}
+.row .t{flex:1;min-width:0}
+.row .t b{display:block;font-weight:700}
+.row .when{font-size:13px;color:var(--muted);white-space:nowrap}
+.row.locked{opacity:.5;cursor:default}
+.settings{display:grid;gap:10px;margin-top:28px}
+.toggle{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;width:100%;text-align:left}
+.sw{width:48px;height:28px;border-radius:999px;background:var(--line);position:relative;flex:none;transition:background .2s}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:var(--surface);transition:transform .2s}
+.toggle[aria-pressed="true"] .sw{background:var(--accent)}
+.toggle[aria-pressed="true"] .sw::after{transform:translateX(20px)}
+.note{font-size:14px;color:var(--muted)}
+
+/* lesson */
+.intro{margin-bottom:18px}
+.intro h2{font-size:26px;margin-bottom:6px}
+.intro p{margin:0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:grid;gap:10px;margin-bottom:14px}
+.phrase{font-family:var(--f-display);font-size:24px;font-weight:700;line-height:1.2}
+.ex{border-left:3px solid var(--accent);padding-left:12px;font-style:italic}
+.instead{font-size:15px;color:var(--muted)}
+.instead s{text-decoration-thickness:1px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.play{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);color:var(--accent);background:transparent;border-radius:999px;padding:7px 14px;font-weight:700;font-size:15px}
+.play.solid{background:var(--accent);color:var(--accent-ink)}
+.play svg{width:14px;height:14px;fill:currentColor}
+.reps{display:flex;gap:6px;align-items:center;margin-left:auto;font-size:13px;color:var(--muted)}
+.reps button{width:24px;height:24px;border-radius:50%;border:2px solid var(--accent);background:transparent;padding:0}
+.reps button.on{background:var(--accent)}
+.tipbox{background:var(--accent-soft);border-radius:var(--r);padding:18px;display:grid;gap:8px}
+.tipbox h3{font-size:21px}
+.tipbox p{margin:0}
+
+.chat{display:grid;gap:10px;margin-top:6px}
+.msg{max-width:86%;border-radius:16px;padding:10px 14px;border:1px solid var(--line);background:var(--them);text-align:left;display:grid;gap:2px}
+.msg.B{justify-self:end;background:var(--you);border-color:transparent}
+.msg .who{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.msg.hidden .say{filter:blur(6px);user-select:none}
+.msg.hidden .ko{visibility:hidden}
+.msg.speaking{outline:2px solid var(--accent)}
+.setting{font-size:14px;color:var(--muted)}
+
+.q{display:grid;gap:8px}
+.q p{margin:0;font-weight:600}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:12px 14px;font-size:16px}
+.opt.right{border-color:var(--good);background:var(--good-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt:disabled,.row:disabled{color:var(--ink);opacity:1}
+.row.locked:disabled{opacity:.5}
+.why{font-size:15px;color:var(--muted);margin:0}
+
+.reveal{border:1.5px dashed var(--accent);background:transparent;color:var(--accent);border-radius:12px;padding:12px;font-weight:700;width:100%}
+.sample{font-size:19px;font-weight:600}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);
+  padding:12px max(16px, env(safe-area-inset-right, 0px)) calc(12px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px))}
+.bar .in{max-width:560px;margin:0 auto;display:flex;gap:10px}
+.bar .back{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:14px 20px;font-weight:700}
+.bar .big{flex:1}
+.done-screen{text-align:center;display:grid;gap:12px;padding-block:30px}
+.done-screen .ring{width:96px;height:96px;margin:0 auto;border-radius:50%;background:var(--good);display:grid;place-items:center}
+.done-screen .ring svg{width:46px;height:46px;stroke:var(--bg);fill:none;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.done-screen h2{font-size:30px}
+.msgbox{padding:30px 0;color:var(--muted)}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap" id="app"><p class="msgbox">Loading today's lesson…</p></div>
+
+<script>
+(function(){
+const STORE_KEY = "smalltalk.v1";
+const STEP_NAMES = ["Phrases", "Tip", "Conversation", "Quick check", "Your turn"];
+const STEP_MIN = [6, 1, 3, 2, 3];
+const app = document.getElementById("app");
+let DATA = null;
+let state = load();
+let view = { day: null, step: 0, quiz: {}, shown: {}, reps: {}, hideMine: false };
+
+function load(){
+  try { const s = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); return { done: s.done || {}, dates: s.dates || [], ko: s.ko === true, slow: !!s.slow }; }
+  catch(e){ return { done: {}, dates: [], ko: false, slow: false }; }
+}
+function save(){ try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch(e){} }
+
+/* ---------- tiny DOM helper (all content set as text) ---------- */
+function h(tag, attrs, ...kids){
+  const el = document.createElement(tag);
+  for (const k in (attrs || {})){
+    const v = attrs[k];
+    if (v == null || v === false) continue;
+    if (k === "class") el.className = v;
+    else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+    else el.setAttribute(k, v === true ? "" : v);
+  }
+  for (const kid of kids.flat(Infinity)){
+    if (kid == null || kid === false) continue;
+    el.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
+  }
+  return el;
+}
+function svg(path){ const s = document.createElementNS("http://www.w3.org/2000/svg","svg"); s.setAttribute("viewBox","0 0 16 16"); s.setAttribute("aria-hidden","true"); const p = document.createElementNS("http://www.w3.org/2000/svg","path"); p.setAttribute("d", path); s.append(p); return s; }
+const PLAY = "M4 2.5v11l9-5.5z";
+
+/* ---------- dates ---------- */
+function mid(d){ return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+function startDate(){ const [y,m,d] = DATA.start.split("-").map(Number); return new Date(y, m-1, d); }
+function todayIndex(){ return Math.round((mid(new Date()) - startDate()) / 86400000); }
+function dayDate(i){ const d = startDate(); d.setDate(d.getDate() + i); return d; }
+function fmt(d){ return d.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }); }
+function iso(d){ return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0"); }
+function streak(){
+  const set = new Set(state.dates); let n = 0; const d = mid(new Date());
+  if (!set.has(iso(d))) d.setDate(d.getDate() - 1);
+  while (set.has(iso(d))){ n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+
+/* ---------- speech: phone voice first, Claude voice as backup ---------- */
+const synth = window.speechSynthesis || null;
+let voices = [];
+function pickVoices(){
+  if (!synth) return;
+  const all = synth.getVoices().filter(v => /^en[-_]US/i.test(v.lang));
+  const pref = ["Samantha","Ava","Allison","Susan","Zoe","Nicky","Google US English","Aria","Jenny","Joanna"];
+  const ranked = [];
+  pref.forEach(p => { const v = all.find(v => v.name.includes(p) && !ranked.includes(v)); if (v) ranked.push(v); });
+  all.forEach(v => { if (!ranked.includes(v)) ranked.push(v); });
+  voices = ranked;
+}
+if (synth){ pickVoices(); if (typeof synth.addEventListener === "function") synth.addEventListener("voiceschanged", pickVoices); else synth.onvoiceschanged = pickVoices; }
+let tts = null;
+let speakToken = 0;
+/* recorded clips from the voice library (audio/<key>.mp3); listed in audio/index.json */
+let CLIPS = new Set();
+const player = new Audio(); player.preload = "auto";
+function canSpeak(){ return CLIPS.size > 0; }
+function speak(text, opts){
+  opts = opts || {};
+  const rate = opts.slow || state.slow ? 0.72 : 0.95;
+  const token = ++speakToken;
+  if (opts.clip && CLIPS.has(opts.clip)){
+    try { synth && synth.cancel(); } catch(e){}
+    return new Promise(resolve => {
+      player.onended = () => resolve(token === speakToken);
+      player.onerror = () => resolve(false);
+      player.src = "audio/" + opts.clip + ".mp3";
+      player.playbackRate = opts.slow || state.slow ? 0.8 : 1;
+      try { player.preservesPitch = true; player.webkitPreservesPitch = true; } catch(e){}
+      const p = player.play(); if (p && p.catch) p.catch(() => resolve(false));
+    });
+  }
+  return new Promise(resolve => {
+    if (synth){
+      try {
+        synth.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = "en-US"; u.rate = rate;
+        const v = voices[opts.alt && voices.length > 1 ? 1 : 0]; if (v) u.voice = v;
+        if (opts.alt && voices.length < 2) u.pitch = 1.15;
+        u.onend = u.onerror = () => resolve(token === speakToken);
+        synth.speak(u);
+        return;
+      } catch(e){}
+    }
+    if (tts){
+      tts.speak(text, { rate: Math.max(0.7, rate), language: "en", voice: opts.alt ? "airy" : "rounded" })
+        .then(() => resolve(token === speakToken)).catch(() => resolve(false));
+      return;
+    }
+    resolve(false);
+  });
+}
+function stopSpeaking(){ speakToken++; try { player.pause(); } catch(e){} try { synth && synth.cancel(); } catch(e){} try { tts && tts.stop(); } catch(e){} }
+function playBtn(text, label, opts){
+  if (!(opts && opts.clip && CLIPS.has(opts.clip))) return null;  // library recordings only, never the phone voice
+  return h("button", { class: "play" + (opts && opts.solid ? " solid" : ""), type: "button", onclick: () => speak(text, opts) }, svg(PLAY), label || "Listen");
+}
+
+/* ---------- routing ---------- */
+function route(){
+  stopSpeaking();
+  const m = /^#day-(\d+)$/.exec(location.hash);
+  const t = todayIndex();
+  if (m){
+    const i = Number(m[1]) - 1;
+    if (i >= 0 && i < DATA.lessons.length && i <= t){
+      if (view.day !== i) view = { day: i, step: 0, quiz: {}, shown: {}, reps: {}, hideMine: false };
+      return renderLesson();
+    }
+  }
+  view.day = null;
+  renderHome();
+}
+function go(hash){ if (location.hash === hash) route(); else location.hash = hash; }
+function goHome(){ if (location.hash){ history.pushState("", document.title, location.pathname + location.search); } route(); }
+
+/* ---------- home ---------- */
+function renderHome(){
+  document.body.classList.toggle("no-ko", !state.ko);
+  const n = DATA.lessons.length, t = todayIndex();
+  const ti = Math.min(Math.max(t, 0), n - 1);
+  const L = DATA.lessons[ti];
+  const allDone = t >= n;
+  const notYet = t < 0;
+  const doneCount = Object.keys(state.done).length;
+  const todayDone = !!state.done[ti + 1];
+
+  const top = h("header", { class: "top" },
+    h("div", { class: "grow" }, h("h1", {}, "Small Talk Daily"), h("div", { class: "sub" }, fmt(new Date()))));
+
+  let hero;
+  if (notYet){
+    hero = h("section", { class: "today" }, h("div", { class: "eyebrow" }, "Starts " + fmt(startDate())), h("h2", {}, "Your first lesson is almost here"));
+  } else {
+    hero = h("section", { class: "today" },
+      h("div", { class: "eyebrow" }, allDone ? "Review any day" : (todayDone ? "Today · done" : "Today · Day " + (ti + 1))),
+      h("h2", {}, allDone ? "New lessons are on the way" : L.title),
+      allDone ? h("p", {}, "You finished every lesson so far. Pick any day below to practice again.") : [
+        h("p", {}, L.scene),
+        h("p", { class: "ko" }, L.titleKo)
+      ],
+      allDone ? null : h("div", { class: "plan" }, STEP_NAMES.map((s, i) => h("span", {}, s + " " + STEP_MIN[i] + "m"))),
+      allDone ? null : h("button", { class: "big", type: "button", onclick: () => go("#day-" + (ti + 1)) }, todayDone ? "Practice again" : "Start · about 15 min")
+    );
+  }
+
+  const st = streak();
+  const stats = h("div", { class: "stats" },
+    h("div", { class: "stat" }, h("b", {}, st), h("span", {}, st === 1 ? "day in a row" : "days in a row")),
+    h("div", { class: "stat" }, h("b", {}, doneCount + " / " + n), h("span", {}, "lessons done")));
+
+  const list = h("div", { class: "list" }, DATA.lessons.map((les, i) => {
+    const locked = i > t;
+    const cls = "row" + (state.done[i+1] ? " done" : "") + (i === t ? " today" : "") + (locked ? " locked" : "");
+    return h("button", { class: cls, type: "button", disabled: locked, onclick: locked ? null : () => go("#day-" + (i + 1)) },
+      h("span", { class: "n" }, i + 1),
+      h("span", { class: "t" }, h("b", {}, les.title), h("span", { class: "ko" }, les.titleKo)),
+      h("span", { class: "when" }, locked ? "Opens " + fmt(dayDate(i)) : (state.done[i+1] ? "Done" : (i === t ? "Today" : "Ready"))));
+  }));
+
+  const settings = h("section", { class: "settings" },
+    h("div", { class: "eyebrow" }, "Settings"),
+    toggle("Korean hints", "한국어 도움말 보기", state.ko, v => { state.ko = v; save(); renderHome(); }),
+    toggle("Slower voice", "천천히 읽어 주기", state.slow, v => { state.slow = v; save(); renderHome(); }),
+    canSpeak() ? null : h("p", { class: "note" }, "The recordings didn't load. Check your connection and reload the page."),
+    h("p", { class: "note" }, "Tip: in Safari, tap Share → Add to Home Screen to open this like an app."));
+
+  app.replaceChildren(top, hero, stats, h("div", { class: "eyebrow" }, "All lessons"), list, settings);
+  window.scrollTo(0, 0);
+}
+function toggle(label, ko, on, cb){
+  return h("button", { class: "toggle", type: "button", "aria-pressed": on ? "true" : "false", onclick: () => cb(!on) },
+    h("span", {}, h("b", {}, label), " ", h("span", { class: "ko" }, ko)), h("span", { class: "sw" }));
+}
+
+/* ---------- lesson ---------- */
+function renderLesson(){
+  document.body.classList.toggle("no-ko", !state.ko);
+  const L = DATA.lessons[view.day];
+  const finished = view.step >= STEP_NAMES.length;
+  const top = h("header", { class: "top" },
+    h("button", { class: "iconbtn", type: "button", onclick: goHome }, "‹ Home"),
+    h("div", { class: "grow" },
+      h("div", { class: "sub" }, "Day " + (view.day + 1) + (finished ? "" : " · " + STEP_NAMES[view.step])),
+      h("div", { class: "dots" }, STEP_NAMES.map((_, i) => h("i", { class: i <= view.step ? "on" : "" })))));
+
+  let body;
+  if (finished) body = doneScreen(L);
+  else body = [stepPhrases, stepTip, stepTalk, stepQuiz, stepSpeak][view.step](L);
+
+  const nodes = [top, h("main", {}, body)];
+  if (!finished){
+    const last = view.step === STEP_NAMES.length - 1;
+    nodes.push(h("nav", { class: "bar" }, h("div", { class: "in" },
+      view.step > 0 ? h("button", { class: "back", type: "button", onclick: () => setStep(view.step - 1) }, "Back") : null,
+      h("button", { class: "big", type: "button", onclick: () => { if (last) finish(); setStep(view.step + 1); } },
+        last ? "Finish today's lesson" : "Next: " + STEP_NAMES[view.step + 1]))));
+  }
+  app.replaceChildren(...nodes);
+}
+function setStep(s){ stopSpeaking(); view.step = s; renderLesson(); window.scrollTo(0, 0); }
+function finish(){
+  state.done[view.day + 1] = true;
+  const d = iso(new Date()); if (!state.dates.includes(d)) state.dates.push(d);
+  if (state.dates.length > 400) state.dates = state.dates.slice(-400);
+  save();
+}
+
+function stepPhrases(L){
+  return [
+    h("section", { class: "intro" }, h("h2", {}, L.title), h("p", {}, L.scene), h("p", { class: "ko" }, L.sceneKo)),
+    h("p", { class: "note" }, "Listen, then say each phrase out loud three times. Tap a circle each time."),
+    L.phrases.map((p, i) => {
+      const key = view.day + ":" + i; const n = view.reps[key] || 0;
+      const reps = h("span", { class: "reps", "aria-label": "Times practiced" }, "Say it",
+        [0,1,2].map(k => h("button", { type: "button", class: k < n ? "on" : "", "aria-label": "Said it " + (k+1) + " times",
+          onclick: () => { view.reps[key] = (k < n && k === n - 1) ? k : k + 1; renderLesson(); } })));
+      return h("article", { class: "card" },
+        h("div", { class: "phrase" }, p.en),
+        h("div", { class: "ko" }, p.ko),
+        h("div", { class: "btns" }, playBtn(p.en, "Listen", { solid: true, clip: dk() + "-p" + i }), playBtn(p.en, "Slow", { slow: true, clip: dk() + "-p" + i }), reps),
+        h("div", {}, p.use),
+        h("div", { class: "ex" }, "“" + p.ex + "”"),
+        h("div", { class: "btns" }, playBtn(p.ex, "Hear example", { clip: dk() + "-e" + i })),
+        h("div", { class: "instead" }, "Instead of: ", h("s", {}, p.instead)));
+    })
+  ];
+}
+function stepTip(L){
+  return [
+    h("section", { class: "intro" }, h("div", { class: "eyebrow" }, "Native tip"), h("h2", {}, L.tip.title)),
+    h("div", { class: "tipbox" }, h("p", {}, L.tip.body), h("p", { class: "ko" }, L.tip.ko)),
+    h("p", { class: "note", style: "margin-top:16px" }, "Quick review: tap each phrase to hear it once more."),
+    h("div", { class: "btns" }, L.phrases.map((p, i) => playBtn(p.en, p.en, { clip: dk() + "-p" + i })))
+  ];
+}
+function stepTalk(L){
+  const D = L.dialogue;
+  const nameOf = s => D.names[s];
+  const bubbles = D.lines.map((ln, i) => {
+    const [who, en, ko] = ln;
+    const hidden = view.hideMine && who === "B" && !view.shown["t" + i];
+    return h("button", { type: "button", class: "msg " + who + (hidden ? " hidden" : ""), "data-i": i,
+      onclick: () => { if (hidden){ view.shown["t" + i] = true; renderLesson(); } if (CLIPS.has(dk() + "-t" + i)) speak(en, { clip: dk() + "-t" + i }); } },
+      h("span", { class: "who" }, nameOf(who)),
+      h("span", { class: "say" }, en),
+      ko ? h("span", { class: "ko" }, ko) : null);
+  });
+  async function playAll(){
+    const tok = speakToken + 1;
+    for (let i = 0; i < D.lines.length; i++){
+      const el = app.querySelector('.msg[data-i="' + i + '"]');
+      if (el){ el.classList.add("speaking"); el.scrollIntoView({ block: "nearest", behavior: "smooth" }); }
+      const ok = await speak(D.lines[i][1], { alt: D.lines[i][0] === "A", clip: dk() + "-t" + i });
+      if (el) el.classList.remove("speaking");
+      if (!ok || speakToken !== tok + i) break;
+      await new Promise(r => setTimeout(r, 350));
+      if (speakToken !== tok + i) break;
+    }
+  }
+  return [
+    h("section", { class: "intro" }, h("h2", {}, "Conversation"), h("p", { class: "setting" }, D.setting)),
+    h("p", { class: "note" }, "1) Listen to the whole talk. 2) Turn on “Hide my lines” and say your part before you tap it."),
+    h("div", { class: "btns", style: "margin-bottom:12px" },
+      canSpeak() ? h("button", { class: "play solid", type: "button", onclick: playAll }, svg(PLAY), "Play all") : null,
+      h("button", { class: "play", type: "button", "aria-pressed": view.hideMine ? "true" : "false",
+        onclick: () => { view.hideMine = !view.hideMine; view.shown = {}; renderLesson(); } }, view.hideMine ? "Show my lines" : "Hide my lines")),
+    h("div", { class: "chat" }, bubbles)
+  ];
+}
+function stepQuiz(L){
+  const answered = Object.keys(view.quiz).length;
+  const right = L.quiz.filter((q, i) => view.quiz[i] === q.answer).length;
+  return [
+    h("section", { class: "intro" }, h("h2", {}, "Quick check"), h("p", {}, "Pick the most natural answer.")),
+    L.quiz.map((q, i) => {
+      const picked = view.quiz[i];
+      return h("div", { class: "card q" },
+        h("p", {}, q.q),
+        order(q.options.length, view.day * 31 + i * 7 + 3).map(k => {
+          const o = q.options[k];
+          let cls = "opt";
+          if (picked != null){ if (k === q.answer) cls += " right"; else if (k === picked) cls += " wrong"; }
+          return h("button", { class: cls, type: "button", disabled: picked != null,
+            onclick: () => { view.quiz[i] = k; renderLesson(); } }, o);
+        }),
+        picked != null ? h("p", { class: "why" }, (picked === q.answer ? "Yes! " : "Not quite. ") + q.why) : null);
+    }),
+    answered === L.quiz.length ? h("p", { class: "note" }, "You got " + right + " of " + L.quiz.length + ".") : null
+  ];
+}
+function dk(){ return "d" + (view.day + 1); }
+function order(n, seed){
+  const a = [...Array(n).keys()]; let s = seed;
+  for (let i = n - 1; i > 0; i--){ s = (s * 9301 + 49297) % 233280; const j = Math.floor(s / 233280 * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+function stepSpeak(L){
+  return [
+    h("section", { class: "intro" }, h("h2", {}, "Your turn"), h("p", {}, "Read the situation. Say your answer out loud first, then check an example.")),
+    L.speak.map((s, i) => {
+      const shown = !!view.shown["s" + i];
+      return h("div", { class: "card" },
+        h("div", {}, h("b", {}, s.prompt)),
+        h("div", { class: "ko" }, s.promptKo),
+        shown ? [h("div", { class: "sample" }, s.sample), h("div", { class: "btns" }, playBtn(s.sample, "Listen", { solid: true, clip: dk() + "-s" + i }), playBtn(s.sample, "Slow", { slow: true, clip: dk() + "-s" + i }))]
+              : h("button", { class: "reveal", type: "button", onclick: () => { view.shown["s" + i] = true; renderLesson(); if (CLIPS.has(dk() + "-s" + i)) speak(s.sample, { clip: dk() + "-s" + i }); } }, "I said it · show an example"));
+    })
+  ];
+}
+function doneScreen(L){
+  const st = streak();
+  const next = view.day + 1 < DATA.lessons.length ? DATA.lessons[view.day + 1] : null;
+  return h("section", { class: "done-screen" },
+    h("div", { class: "ring" }, (() => { const s = document.createElementNS("http://www.w3.org/2000/svg","svg"); s.setAttribute("viewBox","0 0 24 24"); const p = document.createElementNS("http://www.w3.org/2000/svg","path"); p.setAttribute("d","M5 12.5l4.5 4.5L19 7.5"); s.append(p); return s; })()),
+    h("h2", {}, "Nice work today!"),
+    h("p", {}, st > 1 ? st + " days in a row. Keep it going!" : "Come back tomorrow for a new lesson."),
+    h("p", { class: "note" }, "Try one phrase from “" + L.title + "” with a friend this week."),
+    next ? h("p", { class: "note" }, "Next: " + next.title + " · opens " + fmt(dayDate(view.day + 1))) : null,
+    h("button", { class: "big", type: "button", onclick: goHome }, "Back to home"));
+}
+
+/* ---------- boot ---------- */
+window.addEventListener("hashchange", route);
+const clipsReady = fetch("audio/index.json").then(r => r.ok ? r.json() : []).then(a => { if (Array.isArray(a)) CLIPS = new Set(a.filter(k => typeof k === "string" && /^d\d+-[pets]\d+$/.test(k))); }).catch(() => {});
+fetch("lessons.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(d => clipsReady.then(() => { DATA = d; route(); }))
+  .catch(() => { app.replaceChildren(h("p", { class: "msgbox" }, "The lessons didn't load. Check your connection and reload the page.")); });
+})();
+</script>
+</body></html>

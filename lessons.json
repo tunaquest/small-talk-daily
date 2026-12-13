@@ -1,0 +1,2288 @@
+{
+ "start": "2026-12-12",
+ "level": "advanced",
+ "lessons": [
+  {
+   "title": "Venting together",
+   "titleKo": "같이 하소연하고 공감하기",
+   "scene": "Your friend's husband just retired and is home all day. She needs to vent. Commiserating well, without fixing or judging, is one of the most native-sounding skills there is.",
+   "sceneKo": "친구 남편이 은퇴해서 하루 종일 집에 있어요. 친구가 하소연하고 싶어 해요. 고쳐 주거나 판단하지 않고 같이 공감해 주는 건 가장 원어민다운 대화 기술 중 하나예요.",
+   "phrases": [
+    {
+     "en": "He's driving me up the wall.",
+     "ko": "그 사람 때문에 미치겠어.",
+     "use": "Constant, low-level irritation, usually from someone you love. Stronger and more colorful than 'He's annoying me.'",
+     "ex": "He reorganized my spice rack. Alphabetically. He's driving me up the wall.",
+     "instead": "He makes me so stressed."
+    },
+    {
+     "en": "I love him to death, but...",
+     "ko": "정말 사랑하긴 하는데...",
+     "use": "The standard setup before venting about family. It signals loyalty, so the complaint doesn't sound like a real attack.",
+     "ex": "I love him to death, but if he asks what's for dinner one more time...",
+     "instead": "He is a good person, but..."
+    },
+    {
+     "en": "Don't even get me started.",
+     "ko": "말도 꺼내지 마. (할 말이 너무 많아)",
+     "use": "Means 'I have a LOT to say about this.' Funny part: people usually start right after saying it.",
+     "ex": "Holiday travel? Oh, don't even get me started.",
+     "instead": "I have many complaints about that."
+    },
+    {
+     "en": "Welcome to my world.",
+     "ko": "나도 매일 그래. / 이제 내 심정 알겠지?",
+     "use": "Commiserating: 'I deal with this too.' Warm, a little wry.",
+     "ex": "Your husband won't ask for directions either? Welcome to my world.",
+     "instead": "Me too, I have the same situation."
+    },
+    {
+     "en": "Do you want advice, or do you just need to vent?",
+     "ko": "조언이 필요해, 아니면 그냥 털어놓고 싶은 거야?",
+     "use": "A very emotionally fluent question. Close friends really ask this, and people love being asked.",
+     "ex": "Okay, before I say anything: do you want advice, or do you just need to vent?",
+     "instead": "Let me tell you what you should do."
+    },
+    {
+     "en": "That would make me nuts, too.",
+     "ko": "나라도 미쳤을 거야.",
+     "use": "Validation. It tells her that her reaction is normal. 'Nuts' is softer and more playful than 'crazy.'",
+     "ex": "He follows you around the grocery store? That would make me nuts, too.",
+     "instead": "I understand your feeling."
+    }
+   ],
+   "tip": {
+    "title": "Validate first, fix later (or never)",
+    "body": "Among American women friends, jumping straight to solutions (\"You should just tell him...\") can feel like you're not listening. The native move is to mirror the feeling first: \"Ugh, that would make me nuts.\" Offer advice only if she asks, or ask the vent-or-advice question.",
+    "ko": "미국 여성 친구들 사이에서는 바로 해결책을 말하면 안 듣는 것처럼 느껴질 수 있어요. 먼저 감정에 공감하고, 조언은 원할 때만."
+   },
+   "dialogue": {
+    "setting": "Coffee at a friend's kitchen table",
+    "names": {
+     "A": "Linda",
+     "B": "You"
+    },
+    "lines": [
+     [
+      "A",
+      "Okay, I need to vent. Rick's been retired for three weeks and he's driving me up the wall.",
+      "나 하소연 좀 할게. 릭이 은퇴한 지 3주 됐는데 진짜 미치겠어."
+     ],
+     [
+      "B",
+      "Oh no. What's he doing?",
+      "어머. 뭘 하는데?"
+     ],
+     [
+      "A",
+      "He reorganized my pantry. My pantry! And now he 'helps' me grocery shop.",
+      "내 식료품 창고를 다시 정리했어. 내 창고를! 이제는 장 보는 것도 '도와준대.'"
+     ],
+     [
+      "B",
+      "Ha! Welcome to my world. When Tom retired, he started critiquing how I load the dishwasher.",
+      "하! 이제 내 심정 알겠지. 톰도 은퇴하고 나서 내가 식기세척기 넣는 방식까지 지적하기 시작했어."
+     ],
+     [
+      "A",
+      "Stop. I love him to death, but I need my house back.",
+      "그만. 정말 사랑하긴 하는데 내 집을 돌려받고 싶어."
+     ],
+     [
+      "B",
+      "That would make me nuts, too. Do you want advice, or do you just need to vent?",
+      "나라도 미쳤을 거야. 조언이 필요해, 아니면 그냥 털어놓고 싶은 거야?"
+     ],
+     [
+      "A",
+      "Honestly? Both. Mostly vent.",
+      "솔직히? 둘 다. 근데 주로 털어놓고 싶어."
+     ],
+     [
+      "B",
+      "Okay, vent away. And then I'm telling you about the pickleball league Tom joined. Best thing that ever happened to us.",
+      "좋아, 실컷 해. 그다음에 톰이 들어간 피클볼 리그 얘기해 줄게. 우리한테 일어난 일 중 최고였어."
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Your friend's mother was just diagnosed with dementia. Which response is a mistake?",
+     "options": [
+      "It is what it is.",
+      "Oh, honey. That's so hard.",
+      "I'm so sorry. How are you holding up?"
+     ],
+     "answer": 0,
+     "why": "\"It is what it is\" sounds dismissive about someone else's serious pain. Save it for your own small annoyances."
+    },
+    {
+     "q": "A friend complains that her son never calls. The most emotionally fluent first reply:",
+     "options": [
+      "Ugh, that would drive me nuts.",
+      "You should call him first.",
+      "Maybe he is busy with work."
+     ],
+     "answer": 0,
+     "why": "Validate first. The other two jump to fixing or defending the son."
+    },
+    {
+     "q": "\"Don't even get me started\" usually means:",
+     "options": [
+      "I have a lot of opinions on this.",
+      "Please change the subject now.",
+      "I haven't started yet."
+     ],
+     "answer": 0,
+     "why": "It's an invitation disguised as a refusal. People nearly always keep going."
+    },
+    {
+     "q": "Why do people say \"I love him to death, but...\" before complaining?",
+     "options": [
+      "To show loyalty, so the venting stays light",
+      "To show they're really angry",
+      "Because it's polite to mention love"
+     ],
+     "answer": 0,
+     "why": "It frames the complaint as affectionate, not as a real criticism of the marriage."
+    }
+   ],
+   "speak": [
+    {
+     "prompt": "Your friend says her adult daughter moved back home and leaves dishes everywhere. Validate her, then add a short story of your own.",
+     "promptKo": "다 큰 딸이 집에 돌아와서 설거지를 쌓아 둔다고 친구가 말해요. 공감하고, 비슷한 경험을 짧게 덧붙여 보세요.",
+     "sample": "Oh, that would make me nuts. Welcome to my world, honestly. When my son was home last summer, I found cereal bowls under his bed."
+    },
+    {
+     "prompt": "Your friend is clearly upset about her sister. Ask whether she wants advice or just wants to vent.",
+     "promptKo": "친구가 언니 때문에 속상해해요. 조언을 원하는지 그냥 털어놓고 싶은지 물어보세요.",
+     "sample": "Okay, I'm all ears. Do you want my two cents, or do you just need to vent for a minute?"
+    },
+    {
+     "prompt": "Vent about something small in your own life, using \"I love him/her to death, but...\"",
+     "promptKo": "'I love him/her to death, but...'을 써서 일상의 작은 불만을 털어놔 보세요.",
+     "sample": "I love my husband to death, but he has to tell me every single thing he read on the news. Every. Single. Thing."
+    }
+   ]
+  },
+  {
+   "title": "Disagreeing nicely",
+   "titleKo": "기분 상하지 않게 반대 의견 말하기",
+   "scene": "Book club. Everyone loved the book, and you didn't. Saying so without killing the mood takes softeners and a light touch.",
+   "sceneKo": "북클럽. 다들 그 책을 좋아했는데 나는 별로였어요. 분위기를 깨지 않고 말하려면 완충 표현과 가벼운 톤이 필요해요.",
+   "phrases": [
+    {
+     "en": "I don't know, I kind of saw it differently.",
+     "ko": "글쎄, 난 좀 다르게 봤어.",
+     "use": "'I don't know' and 'kind of' soften the disagreement. It means 'I disagree,' but nobody feels attacked.",
+     "ex": "I don't know, I kind of saw her as the villain, actually.",
+     "instead": "I think differently."
+    },
+    {
+     "en": "I can see that, but...",
+     "ko": "그럴 수도 있겠다, 근데...",
+     "use": "Acknowledge their view before adding yours. It's the 'yes, and' of polite conversation.",
+     "ex": "I can see that, but the ending felt rushed to me.",
+     "instead": "Yes, but you are wrong because..."
+    },
+    {
+     "en": "Maybe it's just me, but...",
+     "ko": "나만 그런가 모르겠는데...",
+     "use": "Takes ownership of the opinion. Often, others secretly agree.",
+     "ex": "Maybe it's just me, but I really couldn't stand the husband.",
+     "instead": "Everyone should think that..."
+    },
+    {
+     "en": "It didn't really do it for me.",
+     "ko": "나한테는 별로 와닿지 않았어.",
+     "use": "A gentle 'I didn't like it.' Makes it about taste, not quality.",
+     "ex": "The writing was beautiful, but the story didn't really do it for me.",
+     "instead": "It was a bad book."
+    },
+    {
+     "en": "Fair point.",
+     "ko": "일리 있네.",
+     "use": "Concede gracefully when someone makes a good argument. It keeps the debate friendly.",
+     "ex": "Fair point. I hadn't thought about it from the daughter's side.",
+     "instead": "Okay, you are right and I am wrong."
+    },
+    {
+     "en": "Let's agree to disagree.",
+     "ko": "서로 생각이 다른 걸로 하자.",
+     "use": "Ends a debate warmly. Say it with a smile and move on.",
+     "ex": "Okay, okay, let's agree to disagree. Who wants more wine?",
+     "instead": "Let's stop talking about this."
+    }
+   ],
+   "tip": {
+    "title": "Hedges make opinions land softly",
+    "body": "Native speakers wrap opinions in small cushions: \"I feel like...\", \"kind of\", \"a little\", \"honestly\", \"for me\". \"That was boring\" can sound blunt. \"For me, it was a little slow\" says the same thing and invites conversation.",
+    "ko": "원어민은 의견에 쿠션을 넣어요: 'I feel like', 'kind of', 'a little', 'for me'. 'That was boring'보다 'For me, it was a little slow'가 훨씬 부드러워요."
+   },
+   "dialogue": {
+    "setting": "Book club in someone's living room",
+    "names": {
+     "A": "Susan",
+     "B": "You"
+    },
+    "lines": [
+     [
+      "A",
+      "Wasn't it amazing? I cried at the end. I think it's my favorite book this year.",
+      "정말 대단하지 않았어? 마지막에 울었어. 올해 최고의 책인 것 같아."
+     ],
+     [
+      "B",
+      "I can see why people love it. Maybe it's just me, but it didn't really do it for me.",
+      "다들 좋아하는 이유는 알겠어. 나만 그런가 모르겠는데, 나한테는 별로 와닿지 않았어."
+     ],
+     [
+      "A",
+      "What? Why not?",
+      "뭐? 왜?"
+     ],
+     [
+      "B",
+      "I don't know, I kind of saw the mother differently. I felt like she was being really selfish.",
+      "글쎄, 난 엄마 캐릭터를 좀 다르게 봤어. 꽤 이기적이라고 느꼈거든."
+     ],
+     [
+      "A",
+      "But she gave up everything for her kids!",
+      "근데 그 엄마는 애들을 위해 모든 걸 포기했잖아!"
+     ],
+     [
+      "B",
+      "Fair point. But she never asked them what they wanted.",
+      "일리 있네. 그래도 애들한테 뭘 원하는지 한 번도 안 물어봤잖아."
+     ],
+     [
+      "A",
+      "Huh. Okay, I hadn't thought about it that way.",
+      "흠. 그렇게는 생각 못 해 봤네."
+     ],
+     [
+      "B",
+      "Let's agree to disagree. Now, who brought that lemon cake? I need the recipe.",
+      "서로 생각이 다른 걸로 하자. 그나저나 레몬 케이크 누가 가져왔어? 레시피 알려 줘."
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The group loved a movie you found boring. The best way to say so:",
+     "options": [
+      "Honestly, it was a little slow for me.",
+      "It was boring.",
+      "I disagree with all of you."
+     ],
+     "answer": 0,
+     "why": "\"Honestly\" plus \"a little\" plus \"for me\" turns a verdict into a personal view."
+    },
+    {
+     "q": "\"It didn't really do it for me\" means:",
+     "options": [
+      "I didn't enjoy it much.",
+      "It didn't work properly.",
+      "I didn't finish it."
+     ],
+     "answer": 0,
+     "why": "It's about taste, not about whether the thing is good."
+    },
+    {
+     "q": "Someone makes a good argument against your view. A graceful reply:",
+     "options": [
+      "Fair point.",
+      "Whatever you say.",
+      "Okay, I lose."
+     ],
+     "answer": 0,
+     "why": "\"Whatever you say\" sounds sarcastic. \"Fair point\" is gracious."
+    },
+    {
+     "q": "After \"Let's agree to disagree,\" the native move is to:",
+     "options": [
+      "Change the subject lightly.",
+      "Make one more argument.",
+      "Stay quiet for a while."
+     ],
+     "answer": 0,
+     "why": "The phrase is an exit. Follow it with something fun, like food or a new topic."
+    }
+   ],
+   "speak": [
+    {
+     "prompt": "Everyone at dinner loves the new restaurant downtown. You thought it was overpriced. Share your view softly.",
+     "promptKo": "다들 시내 새 식당을 좋아하는데, 나는 너무 비싸다고 생각했어요. 부드럽게 의견을 말해 보세요.",
+     "sample": "I can see why people love it, the decor is gorgeous. But maybe it's just me, I felt like it was a little overpriced for what you get."
+    },
+    {
+     "prompt": "Your friend makes a good point that changes your mind a little. Respond.",
+     "promptKo": "친구가 내 생각을 조금 바꿀 만한 좋은 지적을 했어요. 답해 보세요.",
+     "sample": "Fair point. I hadn't thought about it that way. Okay, I'll give it another chance."
+    },
+    {
+     "prompt": "A friendly debate about whether to let grandkids have iPads is going nowhere. End it warmly.",
+     "promptKo": "손주에게 아이패드를 줘도 되는지 토론이 끝이 안 나요. 따뜻하게 마무리해 보세요.",
+     "sample": "Okay, we're going to have to agree to disagree on this one. Who wants coffee?"
+    }
+   ]
+  },
+  {
+   "title": "Konglish habits",
+   "titleKo": "나도 모르게 쓰는 콩글리시",
+   "scene": "After years in the US, friends understand you perfectly, so nobody corrects these. That's exactly why they stick. Here are six common ones and what Americans actually say.",
+   "sceneKo": "미국에서 오래 살면 친구들이 다 알아들으니까 아무도 고쳐 주지 않아요. 그래서 오히려 굳어 버리죠. 흔한 여섯 가지와 미국인이 실제로 쓰는 말.",
+   "phrases": [
+    {
+     "en": "You've got this!",
+     "ko": "화이팅! (대신)",
+     "use": "Encouragement before a challenge. 'Fighting!' sounds like you're asking someone to start a fight. Also: 'Good luck, you'll be great!'",
+     "ex": "Your first day volunteering at the hospital? You've got this!",
+     "instead": "Fighting!"
+    },
+    {
+     "en": "I'm just window-shopping.",
+     "ko": "아이쇼핑 중이야. (대신)",
+     "use": "'Eye shopping' isn't used in English. In a store, say 'I'm just looking, thanks.'",
+     "ex": "I'm not buying anything today. I'm just window-shopping.",
+     "instead": "I'm just eye shopping."
+    },
+    {
+     "en": "It's on the house.",
+     "ko": "서비스예요. (대신)",
+     "use": "Something free from a restaurant or shop. To Americans, 'service' just means the waiter's work.",
+     "ex": "The owner brought us dessert and said it's on the house!",
+     "instead": "They gave us service."
+    },
+    {
+     "en": "Let's split it.",
+     "ko": "더치페이하자. (대신)",
+     "use": "'Dutch pay' isn't English. Americans say 'split it', 'split the check', or 'go Dutch' (a bit old-fashioned).",
+     "ex": "Don't worry about it, let's just split it.",
+     "instead": "Let's do Dutch pay."
+    },
+    {
+     "en": "I'm going to the gym. / I work out.",
+     "ko": "헬스 다녀. (대신)",
+     "use": "'Health' doesn't mean the gym. 'I'm doing health' sounds confusing.",
+     "ex": "I've been working out three times a week. My trainer is brutal.",
+     "instead": "I'm doing health."
+    },
+    {
+     "en": "She's very affectionate.",
+     "ko": "스킨십이 많아. (대신)",
+     "use": "'Skinship' is a Korean-English word. Americans say 'affectionate', 'touchy-feely' (can be negative), or 'a hugger'.",
+     "ex": "My granddaughter is such a hugger. She's so affectionate.",
+     "instead": "She likes skinship."
+    }
+   ],
+   "tip": {
+    "title": "Why nobody corrects you",
+    "body": "Friends know what you mean, and correcting a fluent adult feels rude, so these words survive for years. Pick one per week and swap it out on purpose. The others will follow.",
+    "ko": "친구들은 뜻을 알아듣고, 유창한 어른을 고쳐 주는 게 실례 같아서 말을 안 해요. 일주일에 하나씩 의식적으로 바꿔 보세요."
+   },
+   "dialogue": {
+    "setting": "Lunch, then the mall",
+    "names": {
+     "A": "Debbie",
+     "B": "You"
+    },
+    "lines": [
+     [
+      "A",
+      "I'm so nervous about my knee surgery next week.",
+      "다음 주 무릎 수술 때문에 너무 긴장돼."
+     ],
+     [
+      "B",
+      "You've got this! And you've been working out so much, you'll bounce right back.",
+      "넌 잘할 거야! 운동도 그렇게 열심히 했으니까 금방 회복할 거야."
+     ],
+     [
+      "A",
+      "From your lips to God's ears. Oh look, the waiter brought us churros.",
+      "그 말대로 되길. 어머 봐, 웨이터가 츄러스 가져왔어."
+     ],
+     [
+      "B",
+      "He said they're on the house! I love this place.",
+      "서비스래! 나 이 집 너무 좋아."
+     ],
+     [
+      "A",
+      "Okay, let's split the check, and then do you want to hit the mall?",
+      "좋아, 계산은 나눠 하고, 쇼핑몰 갈래?"
+     ],
+     [
+      "B",
+      "Sure, but I'm just window-shopping. I'm trying to be good this month.",
+      "좋아, 근데 난 구경만 할 거야. 이번 달은 아끼려고."
+     ],
+     [
+      "A",
+      "That's what you said last month.",
+      "지난달에도 그렇게 말했잖아."
+     ],
+     [
+      "B",
+      "Okay, rude. Accurate, but rude.",
+      "야, 너무해. 맞는 말이긴 한데 너무해."
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Your friend is about to give a speech at her daughter's wedding. You say:",
+     "options": [
+      "You've got this!",
+      "Fighting!",
+      "Do your best effort!"
+     ],
+     "answer": 0,
+     "why": "\"You've got this!\" is the everyday American cheer."
+    },
+    {
+     "q": "The restaurant gave you a free appetizer. You tell your friend:",
+     "options": [
+      "It was on the house.",
+      "They gave us service.",
+      "It was a service food."
+     ],
+     "answer": 0,
+     "why": "On the house = free, courtesy of the restaurant."
+    },
+    {
+     "q": "Which one sounds natural to an American?",
+     "options": [
+      "I go to the gym three times a week.",
+      "I do health three times a week.",
+      "I go to health club for skinship."
+     ],
+     "answer": 0,
+     "why": "Gym or work out. 'Health' alone means wellness."
+    },
+    {
+     "q": "\"Okay, rude. Accurate, but rude.\" is:",
+     "options": [
+      "Playful teasing between friends",
+      "A real complaint",
+      "Very formal"
+     ],
+     "answer": 0,
+     "why": "Mock-offense is a big part of American friendly banter."
+    }
+   ],
+   "speak": [
+    {
+     "prompt": "Your friend has a job interview tomorrow at 57. Encourage her without saying \"Fighting.\"",
+     "promptKo": "57세 친구가 내일 면접이 있어요. 'Fighting' 없이 응원해 보세요.",
+     "sample": "You've got this! Seriously, they'd be lucky to have you. Text me the second you're done."
+    },
+    {
+     "prompt": "Tell your friend about free dessert you got last weekend.",
+     "promptKo": "지난 주말에 공짜 디저트를 받은 얘기를 해 보세요.",
+     "sample": "We went to that little Italian place, and the owner brought out tiramisu on the house!"
+    },
+    {
+     "prompt": "Describe your exercise routine without using \"health.\"",
+     "promptKo": "'health'라는 말 없이 운동 루틴을 설명해 보세요.",
+     "sample": "I work out at the gym Monday, Wednesday and Friday, and I walk with my neighbor on weekends."
+    }
+   ]
+  },
+  {
+   "title": "Comforting a friend",
+   "titleKo": "힘든 일을 겪는 친구 위로하기",
+   "scene": "A friend shares hard news: her husband has a health scare. What you say in the first minute matters, and the native instinct is to be specific, not vague.",
+   "sceneKo": "친구가 남편 건강에 문제가 생겼다는 힘든 소식을 전해요. 처음 몇 마디가 중요하고, 원어민은 막연하기보다 구체적으로 말해요.",
+   "phrases": [
+    {
+     "en": "I'm so sorry you're going through this.",
+     "ko": "이런 일을 겪고 있다니 정말 마음이 아프다.",
+     "use": "Focuses on her experience, not the facts. Works for almost any bad news.",
+     "ex": "Oh, Carol. I'm so sorry you're going through this.",
+     "instead": "That is very unfortunate news."
+    },
+    {
+     "en": "How are you holding up?",
+     "ko": "너는 좀 괜찮아? / 버틸 만해?",
+     "use": "Asks about HER, not the patient. People often say no one asks them this.",
+     "ex": "Everyone's asking about Jim, but how are you holding up?",
+     "instead": "Are you okay with this situation?"
+    },
+    {
+     "en": "There are no words.",
+     "ko": "뭐라고 해야 할지 모르겠다.",
+     "use": "Honest when nothing fits. Better than a cliché.",
+     "ex": "I just heard about your sister. There are no words.",
+     "instead": "I don't know what to say to you."
+    },
+    {
+     "en": "I'm dropping off dinner Thursday.",
+     "ko": "목요일에 저녁 가져다줄게.",
+     "use": "A specific offer. 'Let me know if you need anything' puts the work on her; this doesn't.",
+     "ex": "Don't argue. I'm dropping off dinner Thursday, and you don't even have to come to the door.",
+     "instead": "Let me know if you need anything."
+    },
+    {
+     "en": "No need to text back.",
+     "ko": "답장 안 해도 돼.",
+     "use": "Lets her receive support without the burden of answering.",
+     "ex": "Thinking of you today. No need to text back.",
+     "instead": "Please reply when you have time."
+    },
+    {
+     "en": "I'm here whenever you want to talk.",
+     "ko": "얘기하고 싶을 때 언제든 연락해.",
+     "use": "Leaves the door open with no pressure.",
+     "ex": "No pressure at all, but I'm here whenever you want to talk.",
+     "instead": "You can call me if you have problems."
+    }
+   ],
+   "tip": {
+    "title": "Specific beats \"let me know\"",
+    "body": "\"Let me know if you need anything\" is kind but almost never used, because asking feels like a burden. Close friends offer something concrete: a meal, a ride, walking the dog. And avoid \"Everything happens for a reason\" or \"At least...\". They can sting.",
+    "ko": "'필요한 거 있으면 말해'는 친절하지만 실제로 부탁하기 어려워요. 식사, 차 태워 주기처럼 구체적으로 제안하세요. 'Everything happens for a reason'이나 'At least...'는 상처가 될 수 있어요."
+   },
+   "dialogue": {
+    "setting": "A phone call",
+    "names": {
+     "A": "Carol",
+     "B": "You"
+    },
+    "lines": [
+     [
+      "A",
+      "So, Jim had a mild heart attack on Sunday. He's okay, but they're keeping him a few days.",
+      "그게, 짐이 일요일에 가벼운 심장마비가 왔어. 괜찮긴 한데 며칠 입원해 있어야 한대."
+     ],
+     [
+      "B",
+      "Oh, Carol. I'm so sorry you're going through this. How are you holding up?",
+      "어머, 캐롤. 이런 일을 겪고 있다니 너무 마음 아프다. 너는 좀 괜찮아?"
+     ],
+     [
+      "A",
+      "Honestly? I haven't slept. Everyone keeps asking about him, which is fine, but...",
+      "솔직히? 잠을 못 잤어. 다들 남편 안부만 묻는데, 그것도 괜찮긴 하지만..."
+     ],
+     [
+      "B",
+      "But nobody's asking about you. I get it.",
+      "근데 아무도 네 안부는 안 묻지. 알아."
+     ],
+     [
+      "A",
+      "Exactly. Thank you for saying that.",
+      "그러니까. 그렇게 말해 줘서 고마워."
+     ],
+     [
+      "B",
+      "Okay, I'm dropping off dinner Thursday. Lasagna. Don't argue.",
+      "좋아, 목요일에 저녁 가져다줄게. 라자냐. 사양하지 마."
+     ],
+     [
+      "A",
+      "You don't have to do that.",
+      "안 그래도 되는데."
+     ],
+     [
+      "B",
+      "I know I don't. I want to. And no need to text back, okay? I'm here whenever you want to talk.",
+      "안 해도 되는 거 알아. 하고 싶어서 그래. 답장 안 해도 되고. 얘기하고 싶을 때 언제든 연락해."
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which response to bad news is most likely to sting?",
+     "options": [
+      "At least it wasn't worse.",
+      "I'm so sorry you're going through this.",
+      "There are no words."
+     ],
+     "answer": 0,
+     "why": "\"At least...\" minimizes the pain, even when you mean well."
+    },
+    {
+     "q": "The most helpful offer to a friend who's overwhelmed:",
+     "options": [
+      "Can I pick up the kids from school on Tuesday?",
+      "Let me know if you need anything.",
+      "Call me if you need help."
+     ],
+     "answer": 0,
+     "why": "A specific offer is easy to say yes to."
+    },
+    {
+     "q": "\"How are you holding up?\" asks about:",
+     "options": [
+      "Her own emotional state",
+      "The patient's health",
+      "Her schedule"
+     ],
+     "answer": 0,
+     "why": "It checks on the person carrying the stress."
+    },
+    {
+     "q": "Why add \"No need to text back\"?",
+     "options": [
+      "So she feels supported without having to answer",
+      "Because you're busy",
+      "To end the friendship"
+     ],
+     "answer": 0,
+     "why": "Grieving or stressed people often feel buried by messages."
+    }
+   ],
+   "speak": [
+    {
+     "prompt": "A friend tells you her mother passed away last week. Respond.",
+     "promptKo": "친구가 지난주에 어머니가 돌아가셨다고 말해요. 답해 보세요.",
+     "sample": "Oh, I'm so sorry. There are no words. How are you holding up?"
+    },
+    {
+     "prompt": "Make a specific offer of help to a friend recovering from surgery.",
+     "promptKo": "수술 후 회복 중인 친구에게 구체적인 도움을 제안해 보세요.",
+     "sample": "I'm going to Costco on Saturday. Send me a list, and I'll drop everything off on your porch."
+    },
+    {
+     "prompt": "Send a short, no-pressure text to a friend going through a hard time.",
+     "promptKo": "힘든 시간을 보내는 친구에게 부담 없는 짧은 문자를 보내 보세요.",
+     "sample": "Thinking of you today. No need to text back. I'm here whenever you want to talk."
+    }
+   ]
+  },
+  {
+   "title": "Teasing and banter",
+   "titleKo": "친구끼리 놀리고 받아치기",
+   "scene": "Close American friends tease each other constantly, and it's a sign of affection. Knowing how to dish it out and take it makes you sound like one of the group.",
+   "sceneKo": "친한 미국 친구들은 서로 자주 놀려요. 애정 표현이에요. 놀리고 받아칠 줄 알면 진짜 한 무리처럼 들려요.",
+   "phrases": [
+    {
+     "en": "Look at you!",
+     "ko": "어머, 너 좀 봐! (멋지다)",
+     "use": "Playful admiration when someone looks great or did something impressive.",
+     "ex": "New haircut, new boots... look at you!",
+     "instead": "You look very different today."
+    },
+    {
+     "en": "Oh, stop it.",
+     "ko": "어머, 그만해~ (쑥스러워)",
+     "use": "Playful reaction to a compliment or teasing. Said with a smile and a hand wave.",
+     "ex": "\"You look twenty-five!\" \"Oh, stop it.\"",
+     "instead": "Please don't say that."
+    },
+    {
+     "en": "Who are you, and what have you done with my friend?",
+     "ko": "너 누구야, 내 친구 어디 갔어?",
+     "use": "When a friend acts totally out of character, usually in a good way.",
+     "ex": "You went hiking at six a.m.? Who are you, and what have you done with my friend?",
+     "instead": "You have changed so much."
+    },
+    {
+     "en": "You're one to talk!",
+     "ko": "너나 잘해! / 사돈 남 말 하네!",
+     "use": "When someone teases you for something they do too.",
+     "ex": "Me, late? You're one to talk!",
+     "instead": "You also do the same thing."
+    },
+    {
+     "en": "I'll allow it.",
+     "ko": "봐준다. / 인정.",
+     "use": "Mock-official approval of something a little cheeky.",
+     "ex": "Dessert before dinner? Hmm... I'll allow it.",
+     "instead": "Okay, I permit it."
+    },
+    {
+     "en": "I see what you did there.",
+     "ko": "무슨 말장난인지 알겠다.",
+     "use": "Noticing a pun or a sneaky move.",
+     "ex": "\"I'm just here for the 'book' club.\" \"Ha, I see what you did there.\"",
+     "instead": "I understood your joke."
+    }
+   ],
+   "tip": {
+    "title": "Teasing is a compliment",
+    "body": "In American friendships, light teasing means \"we're close enough to joke.\" The rule: tease about things people choose (their coffee order, being late), never about things they can't change. Play along with \"Rude!\" or \"You're one to talk!\" rather than getting serious.",
+    "ko": "가벼운 놀림은 '우리 친해'라는 뜻이에요. 규칙: 본인이 선택한 것(커피 취향, 지각)은 놀려도 되지만, 바꿀 수 없는 건 안 돼요. 진지하게 받기보다 'Rude!'로 받아치세요."
+   },
+   "dialogue": {
+    "setting": "Meeting at a coffee shop",
+    "names": {
+     "A": "Patty",
+     "B": "You"
+    },
+    "lines": [
+     [
+      "A",
+      "Okay, look at you! Is that a new jacket?",
+      "어머, 너 좀 봐! 새 재킷이야?"
+     ],
+     [
+      "B",
+      "Oh, stop it. It was on sale.",
+      "어머, 그만해~ 세일한 거야."
+     ],
+     [
+      "A",
+      "And you're early. Who are you, and what have you done with my friend?",
+      "게다가 일찍 왔네. 너 누구야, 내 친구 어디 갔어?"
+     ],
+     [
+      "B",
+      "Excuse me, you're one to talk! You were forty minutes late to my birthday.",
+      "실례지만, 너나 잘해! 내 생일에 40분 늦었잖아."
+     ],
+     [
+      "A",
+      "Okay, fair. I'm getting a muffin. Want one?",
+      "그래, 인정. 나 머핀 먹을 건데. 너도?"
+     ],
+     [
+      "B",
+      "At ten a.m.? I'll allow it.",
+      "오전 10시에? 봐준다."
+     ],
+     [
+      "A",
+      "Good, because I got cinnamon rolls too. I'm on a roll today.",
+      "다행이다, 시나몬 롤도 샀거든. 오늘 나 잘 나가."
+     ],
+     [
+      "B",
+      "Ha. I see what you did there.",
+      "하. 무슨 말장난인지 알겠다."
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Your always-late friend teases you for being two minutes late. You say:",
+     "options": [
+      "You're one to talk!",
+      "I'm very sorry.",
+      "That's not true."
+     ],
+     "answer": 0,
+     "why": "Playful comeback that keeps the banter going."
+    },
+    {
+     "q": "Which topic is generally off-limits for teasing?",
+     "options": [
+      "Someone's weight",
+      "Someone's coffee order",
+      "Someone always being late"
+     ],
+     "answer": 0,
+     "why": "Don't tease about bodies or things people can't easily change."
+    },
+    {
+     "q": "\"I'll allow it\" is:",
+     "options": [
+      "Mock-official, playful approval",
+      "Real permission from a boss",
+      "A refusal"
+     ],
+     "answer": 0,
+     "why": "It sounds like a judge, which is the joke."
+    },
+    {
+     "q": "A friend who never exercises signs up for a marathon. You say:",
+     "options": [
+      "Who are you, and what have you done with my friend?",
+      "Why would you do that?",
+      "You will fail."
+     ],
+     "answer": 0,
+     "why": "Teasing that is also proud of her."
+    }
+   ],
+   "speak": [
+    {
+     "prompt": "Your friend shows up looking great after a vacation. Tease her with a compliment.",
+     "promptKo": "휴가 다녀온 친구가 너무 좋아 보여요. 칭찬 섞인 농담을 해 보세요.",
+     "sample": "Well, look at you! Tan, relaxed... are you even the same person?"
+    },
+    {
+     "prompt": "Your friend teases you about your huge collection of mugs. She has 40 candles. Fire back.",
+     "promptKo": "친구가 내 머그컵 수집을 놀려요. 그 친구는 양초가 40개예요. 받아쳐 보세요.",
+     "sample": "Oh, you're one to talk! How many candles do you have now, forty?"
+    },
+    {
+     "prompt": "Your friend wants to order wine at lunch on a Tuesday. Give playful approval.",
+     "promptKo": "친구가 화요일 점심에 와인을 시키고 싶어 해요. 장난스럽게 허락해 보세요.",
+     "sample": "A glass of wine on a Tuesday? Hmm. I'll allow it."
+    }
+   ]
+  },
+  {
+   "title": "Sharing good news gracefully",
+   "titleKo": "자랑하지 않으면서 좋은 소식 전하기",
+   "scene": "Your son got into medical school. Americans love good news but dislike obvious bragging. Here's how to share proudly and modestly at the same time.",
+   "sceneKo": "아들이 의대에 합격했어요. 미국인들은 좋은 소식을 좋아하지만 노골적인 자랑은 싫어해요. 뿌듯하면서도 겸손하게 전하는 법.",
+   "phrases": [
+    {
+     "en": "I have some fun news!",
+     "ko": "나 좋은 소식 있어!",
+     "use": "A light opener that invites interest without sounding like a brag.",
+     "ex": "Okay, I have some fun news. Can I share?",
+     "instead": "I must tell you my great success."
+    },
+    {
+     "en": "We're over the moon.",
+     "ko": "우리 너무 기뻐서 날아갈 것 같아.",
+     "use": "Very happy. Saying 'we' shares the joy instead of taking credit.",
+     "ex": "Our daughter's engaged! We're over the moon.",
+     "instead": "We are very, very happy."
+    },
+    {
+     "en": "Knock on wood.",
+     "ko": "부정 탈라. (나무 두드리기)",
+     "use": "Said after mentioning good luck so it doesn't 'jinx' it. People often actually tap a table.",
+     "ex": "My back hasn't hurt in a month, knock on wood.",
+     "instead": "I hope it stays like this."
+    },
+    {
+     "en": "I'm not gonna lie, I'm a little proud.",
+     "ko": "솔직히 좀 뿌듯하긴 해.",
+     "use": "Admits pride with a wink. Very relatable.",
+     "ex": "I'm not gonna lie, I'm a little proud. She worked so hard.",
+     "instead": "I am extremely proud."
+    },
+    {
+     "en": "She gets it from me.",
+     "ko": "나 닮아서 그래. (농담)",
+     "use": "A joking brag. Always said with a laugh.",
+     "ex": "Straight A's? Well, obviously she gets it from me.",
+     "instead": "She is smart because of my genes."
+    },
+    {
+     "en": "Fingers crossed!",
+     "ko": "잘되길 빌어 줘!",
+     "use": "Hoping for a good result that hasn't happened yet.",
+     "ex": "He has his final interview Friday. Fingers crossed!",
+     "instead": "Please pray for good result."
+    }
+   ],
+   "tip": {
+    "title": "Credit the effort, share the joy",
+    "body": "The graceful formula: credit the person's hard work (\"He worked so hard\"), share the feeling with \"we,\" and add a little self-deprecating humor. When others share news, match their energy: \"Shut up! That's amazing!\"",
+    "ko": "우아한 공식: 그 사람의 노력을 인정하고, 'we'로 기쁨을 나누고, 살짝 자기 비하 유머를 더하기. 다른 사람이 소식을 전하면 같은 에너지로 반응하세요."
+   },
+   "dialogue": {
+    "setting": "Book club, before the discussion",
+    "names": {
+     "A": "Kathy",
+     "B": "You"
+    },
+    "lines": [
+     [
+      "B",
+      "Okay, before we start, I have some fun news.",
+      "시작하기 전에, 나 좋은 소식 있어."
+     ],
+     [
+      "A",
+      "Ooh, tell us!",
+      "오, 말해 봐!"
+     ],
+     [
+      "B",
+      "Daniel got into medical school! We're over the moon.",
+      "다니엘이 의대에 합격했어! 우리 너무 기뻐."
+     ],
+     [
+      "A",
+      "Shut up! That's amazing! You must be so proud.",
+      "말도 안 돼! 대단하다! 정말 뿌듯하겠다."
+     ],
+     [
+      "B",
+      "I'm not gonna lie, I'm a little proud. He worked so hard for this.",
+      "솔직히 좀 뿌듯하긴 해. 진짜 열심히 했거든."
+     ],
+     [
+      "A",
+      "Well, he obviously gets it from you.",
+      "당연히 너 닮아서 그렇지."
+     ],
+     [
+      "B",
+      "Ha! I'll take it. Now we just need him to get through the first year, knock on wood.",
+      "하! 그 말 받을게. 이제 1학년만 무사히 넘기면 돼. 부정 탈라."
+     ],
+     [
+      "A",
+      "He will. Fingers crossed for all of us.",
+      "잘할 거야. 우리 모두 빌어 줄게."
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which sounds most like bragging?",
+     "options": [
+      "My son is the smartest in his class, obviously.",
+      "We're over the moon. He worked so hard.",
+      "I have some fun news!"
+     ],
+     "answer": 0,
+     "why": "No credit to effort, no humor, so it lands as a brag."
+    },
+    {
+     "q": "You say \"My knees feel great lately.\" To avoid jinxing it, you add:",
+     "options": [
+      "Knock on wood.",
+      "Fingers crossed.",
+      "Over the moon."
+     ],
+     "answer": 0,
+     "why": "Knock on wood protects luck you already have. Fingers crossed is for the future."
+    },
+    {
+     "q": "A friend's daughter just had a baby. The best energy match:",
+     "options": [
+      "Oh my gosh, congratulations! Do you have pictures?",
+      "That's nice.",
+      "Babies are a lot of work."
+     ],
+     "answer": 0,
+     "why": "Match her excitement, then show interest."
+    },
+    {
+     "q": "\"She gets it from me\" is usually:",
+     "options": [
+      "A joke",
+      "A serious claim",
+      "An insult"
+     ],
+     "answer": 0,
+     "why": "Said with a laugh, it softens the pride."
+    }
+   ],
+   "speak": [
+    {
+     "prompt": "Share that your husband finally retired after 30 years, without bragging.",
+     "promptKo": "남편이 30년 만에 드디어 은퇴했다는 소식을 자랑하지 않고 전해 보세요.",
+     "sample": "I have some fun news! Mike officially retired on Friday. Thirty years! We're over the moon."
+    },
+    {
+     "prompt": "Mention that your health has been good this year, and protect your luck.",
+     "promptKo": "올해 건강이 좋았다고 말하고, 부정 타지 않게 해 보세요.",
+     "sample": "I haven't had a single cold this year, knock on wood."
+    },
+    {
+     "prompt": "A friend tells you her grandson made the varsity team. React with matching energy.",
+     "promptKo": "친구가 손자가 학교 대표팀에 뽑혔다고 해요. 같은 에너지로 반응해 보세요.",
+     "sample": "Shut up! That's amazing! You must be so proud. When's his first game?"
+    }
+   ]
+  },
+  {
+   "title": "Changing the subject",
+   "titleKo": "자연스럽게 화제 돌리기",
+   "scene": "Lunch takes a turn into politics, or someone asks something too personal. Smoothly steering the conversation elsewhere is a real social skill.",
+   "sceneKo": "점심 자리에서 정치 얘기가 나오거나, 누군가 너무 사적인 걸 물어요. 대화를 자연스럽게 다른 데로 돌리는 건 진짜 사교 기술이에요.",
+   "phrases": [
+    {
+     "en": "Speaking of which...",
+     "ko": "그 얘기가 나와서 말인데...",
+     "use": "Bridges to a related topic. A smooth exit ramp.",
+     "ex": "Speaking of which, did you ever try that new Thai place?",
+     "instead": "Now let's talk about another topic."
+    },
+    {
+     "en": "That reminds me...",
+     "ko": "아, 그러고 보니...",
+     "use": "Jump to something new as if it just popped into your head.",
+     "ex": "Oh, that reminds me! How was your trip to Arizona?",
+     "instead": "I want to change the subject."
+    },
+    {
+     "en": "Let's not go there.",
+     "ko": "그 얘긴 하지 말자.",
+     "use": "Firm but friendly. Say it with a smile.",
+     "ex": "Politics at Thanksgiving? Haha, let's not go there.",
+     "instead": "I don't want to discuss politics."
+    },
+    {
+     "en": "I try to stay out of that stuff.",
+     "ko": "난 그런 건 좀 거리를 두려고 해.",
+     "use": "Politely declines to share an opinion without judging others.",
+     "ex": "Honestly, I try to stay out of that stuff. Too stressful.",
+     "instead": "I have no opinion about it."
+    },
+    {
+     "en": "Okay, on a lighter note...",
+     "ko": "자, 좀 가벼운 얘기로 넘어가서...",
+     "use": "After a heavy topic, signal a change of mood.",
+     "ex": "Okay, on a lighter note, who's watching the new season of that baking show?",
+     "instead": "Let's talk about happy things now."
+    },
+    {
+     "en": "Oh, you know, it's a long story.",
+     "ko": "아, 얘기하자면 길어.",
+     "use": "Politely dodges a personal question without being rude.",
+     "ex": "\"Why did you move?\" \"Oh, you know, it's a long story. But we love it here!\"",
+     "instead": "I don't want to answer that."
+    }
+   ],
+   "tip": {
+    "title": "Pivot with a question",
+    "body": "The smoothest subject change ends with a question about the other person: \"That reminds me, how's your garden doing?\" People happily follow a question about themselves, and nobody feels shut down.",
+    "ko": "가장 자연스러운 화제 전환은 상대방에 대한 질문으로 끝나요. 'That reminds me, how's your garden doing?' 자기 얘기를 묻는 질문은 다들 기꺼이 따라와요."
+   },
+   "dialogue": {
+    "setting": "Lunch with three friends",
+    "names": {
+     "A": "Barbara",
+     "B": "You"
+    },
+    "lines": [
+     [
+      "A",
+      "Did you see the news this morning? I'm so mad about that new law.",
+      "오늘 아침 뉴스 봤어? 그 새 법 때문에 너무 화나."
+     ],
+     [
+      "B",
+      "Ooh, let's not go there. I try to stay out of that stuff, it's bad for my blood pressure.",
+      "어우, 그 얘긴 하지 말자. 난 그런 건 좀 거리를 둬. 혈압에 안 좋아."
+     ],
+     [
+      "A",
+      "Haha! Fair enough.",
+      "하! 그래, 알겠어."
+     ],
+     [
+      "B",
+      "Speaking of blood pressure, how's your new yoga class?",
+      "혈압 얘기가 나와서 말인데, 새 요가 수업은 어때?"
+     ],
+     [
+      "A",
+      "Oh, I love it. But I can't touch my toes yet.",
+      "아, 너무 좋아. 근데 아직 발끝에 손이 안 닿아."
+     ],
+     [
+      "B",
+      "Same here. Oh, that reminds me, are you still doing the hike Saturday?",
+      "나도. 아, 그러고 보니 토요일 등산은 아직 가?"
+     ],
+     [
+      "A",
+      "Yes! Wait, are you coming? Why did you skip last time?",
+      "응! 잠깐, 너도 와? 지난번엔 왜 빠졌어?"
+     ],
+     [
+      "B",
+      "Oh, you know, it's a long story. But I'm definitely in this time.",
+      "아, 얘기하자면 길어. 근데 이번엔 무조건 갈게."
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "A coworker's spouse asks how much your house cost. You'd rather not say:",
+     "options": [
+      "Oh, you know, it's a long story. But we love the neighborhood!",
+      "None of your business.",
+      "I won't tell you."
+     ],
+     "answer": 0,
+     "why": "Polite dodge, then a positive pivot."
+    },
+    {
+     "q": "The smoothest way to finish a subject change:",
+     "options": [
+      "Ask the other person a question about themselves",
+      "Stop talking",
+      "Say \"New topic.\""
+     ],
+     "answer": 0,
+     "why": "People happily follow a question about themselves."
+    },
+    {
+     "q": "\"Let's not go there\" works best said:",
+     "options": [
+      "With a smile and a light tone",
+      "Angrily",
+      "In a whisper"
+     ],
+     "answer": 0,
+     "why": "Firm content, friendly delivery."
+    },
+    {
+     "q": "After talking about a friend's divorce, you want to lift the mood:",
+     "options": [
+      "Okay, on a lighter note...",
+      "Anyway, I'm bored.",
+      "Let's not go there."
+     ],
+     "answer": 0,
+     "why": "It signals a gentle shift of mood."
+    }
+   ],
+   "speak": [
+    {
+     "prompt": "At a party, someone starts talking about a heated election. Steer away politely.",
+     "promptKo": "파티에서 누군가 뜨거운 선거 얘기를 꺼내요. 정중하게 화제를 돌려 보세요.",
+     "sample": "Ha, let's not go there tonight. Speaking of tonight, who made this dip? It's amazing."
+    },
+    {
+     "prompt": "Someone asks why you don't have more kids. Dodge it gracefully.",
+     "promptKo": "누군가 왜 아이를 더 안 낳았냐고 물어요. 우아하게 피해 보세요.",
+     "sample": "Oh, you know, it's a long story. But we're so happy with our crew. How old are your grandkids now?"
+    },
+    {
+     "prompt": "After a sad conversation, change the mood.",
+     "promptKo": "슬픈 대화 뒤에 분위기를 바꿔 보세요.",
+     "sample": "Okay, on a lighter note, did anyone see the video of the dog surfing?"
+    }
+   ]
+  },
+  {
+   "title": "Phrasal verbs natives use",
+   "titleKo": "원어민이 실제로 쓰는 구동사",
+   "scene": "Fluent non-natives often reach for formal single words like 'postpone' or 'encounter.' Natives use short phrasal verbs. Swapping them in is one of the fastest ways to sound native.",
+   "sceneKo": "유창한 외국인도 'postpone', 'encounter' 같은 격식 있는 단어를 쓰곤 해요. 원어민은 짧은 구동사를 써요. 이걸 바꾸는 게 원어민처럼 들리는 가장 빠른 방법 중 하나예요.",
+   "phrases": [
+    {
+     "en": "I ran into Susan at Target.",
+     "ko": "타깃에서 수잔을 우연히 만났어.",
+     "use": "Meet by chance. Natives almost never say 'encountered.'",
+     "ex": "Guess who I ran into at Target? Our old neighbor!",
+     "instead": "I encountered Susan at Target."
+    },
+    {
+     "en": "I've been putting it off.",
+     "ko": "계속 미뤄 왔어.",
+     "use": "Delaying something you don't want to do.",
+     "ex": "I need a colonoscopy, but I've been putting it off.",
+     "instead": "I have been postponing it."
+    },
+    {
+     "en": "We're trying to cut back.",
+     "ko": "줄이려고 하는 중이야.",
+     "use": "Reduce spending, sugar, screen time...",
+     "ex": "We're trying to cut back on eating out this year.",
+     "instead": "We are trying to reduce."
+    },
+    {
+     "en": "I'll swing by.",
+     "ko": "잠깐 들를게.",
+     "use": "Visit briefly and casually.",
+     "ex": "I'll swing by after my hair appointment and drop off the dish.",
+     "instead": "I will visit your house shortly."
+    },
+    {
+     "en": "It turned out great.",
+     "ko": "결과적으로 잘됐어.",
+     "use": "Describes how something ended up.",
+     "ex": "I was so nervous about the party, but it turned out great.",
+     "instead": "The result was very good."
+    },
+    {
+     "en": "I think I'll sit this one out.",
+     "ko": "이번엔 빠질게.",
+     "use": "Not participating this time, with no drama.",
+     "ex": "Karaoke? I think I'll sit this one out, but I'll cheer!",
+     "instead": "I will not participate in this activity."
+    }
+   ],
+   "tip": {
+    "title": "Short words, native feel",
+    "body": "English has a formal Latin layer (postpone, reduce, encounter, visit) and an everyday layer of phrasal verbs (put off, cut back, run into, swing by). In casual talk, natives choose the second almost every time. Pick one swap a day.",
+    "ko": "영어에는 격식 있는 단어(postpone, reduce)와 일상적인 구동사(put off, cut back)가 있어요. 일상 대화에서 원어민은 거의 항상 구동사를 써요. 하루에 하나씩 바꿔 보세요."
+   },
+   "dialogue": {
+    "setting": "Walking the dogs together",
+    "names": {
+     "A": "Lisa",
+     "B": "You"
+    },
+    "lines": [
+     [
+      "A",
+      "You'll never guess who I ran into at Target. Pam!",
+      "타깃에서 누굴 만났게. 팸!"
+     ],
+     [
+      "B",
+      "No way! I've been meaning to call her, but I keep putting it off.",
+      "진짜? 전화해야지 하면서 계속 미뤘는데."
+     ],
+     [
+      "A",
+      "She's doing great. They're trying to cut back and travel more.",
+      "잘 지내더라. 지출 줄이고 여행을 더 다니려고 한대."
+     ],
+     [
+      "B",
+      "Smart. How did her daughter's wedding turn out?",
+      "현명하다. 딸 결혼식은 어떻게 됐대?"
+     ],
+     [
+      "A",
+      "It turned out great! It rained, but they danced anyway.",
+      "잘 끝났대! 비가 왔는데 그래도 춤췄대."
+     ],
+     [
+      "B",
+      "Love that. Are you doing the wine tasting Friday?",
+      "좋다. 금요일 와인 시음회 가?"
+     ],
+     [
+      "A",
+      "I think I'll sit this one out. Early flight Saturday.",
+      "이번엔 빠질래. 토요일에 아침 비행기야."
+     ],
+     [
+      "B",
+      "Okay. I'll swing by Thursday and grab your plant before you go.",
+      "알았어. 떠나기 전에 목요일에 들러서 화분 가져갈게."
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Most natural in casual conversation:",
+     "options": [
+      "I keep putting off my dentist appointment.",
+      "I keep postponing my dentist appointment.",
+      "I keep delaying the dental appointment schedule."
+     ],
+     "answer": 0,
+     "why": "All are correct, but only the first sounds like everyday talk."
+    },
+    {
+     "q": "\"I'll swing by\" means:",
+     "options": [
+      "I'll visit briefly.",
+      "I'll call you.",
+      "I'll dance."
+     ],
+     "answer": 0,
+     "why": "A quick, casual stop."
+    },
+    {
+     "q": "You want to skip the group's zip-line activity, no big deal:",
+     "options": [
+      "I think I'll sit this one out.",
+      "I refuse to participate.",
+      "I will not do zip line."
+     ],
+     "answer": 0,
+     "why": "Light and drama-free."
+    },
+    {
+     "q": "\"We're cutting back on sugar\" means:",
+     "options": [
+      "Eating less sugar",
+      "Buying more sugar",
+      "Cutting sugar into pieces"
+     ],
+     "answer": 0,
+     "why": "Cut back = reduce."
+    }
+   ],
+   "speak": [
+    {
+     "prompt": "Tell a friend you met your old coworker by chance at the pharmacy.",
+     "promptKo": "약국에서 옛 직장 동료를 우연히 만났다고 친구에게 말해 보세요.",
+     "sample": "You'll never guess who I ran into at CVS. My old boss from the bank!"
+    },
+    {
+     "prompt": "Admit you've been delaying cleaning out the garage.",
+     "promptKo": "차고 정리를 계속 미뤄 왔다고 털어놔 보세요.",
+     "sample": "I've been putting off cleaning the garage for, like, two years."
+    },
+    {
+     "prompt": "Tell your friend you'll stop by briefly to return her casserole dish.",
+     "promptKo": "친구에게 캐서롤 그릇 돌려주러 잠깐 들르겠다고 말해 보세요.",
+     "sample": "I'll swing by tomorrow morning and drop off your dish."
+    }
+   ]
+  },
+  {
+   "title": "Gossip, the nice way",
+   "titleKo": "선 넘지 않는 수다",
+   "scene": "Talking about other people is part of every friendship. The trick is sharing news without sounding mean, and knowing a few phrases that are sweeter or sharper than they look.",
+   "sceneKo": "다른 사람 얘기는 모든 우정의 일부예요. 요령은 못되게 들리지 않으면서 소식을 나누는 것, 그리고 보기보다 달콤하거나 날카로운 표현을 아는 거예요.",
+   "phrases": [
+    {
+     "en": "Did you hear about...?",
+     "ko": "...얘기 들었어?",
+     "use": "The classic gossip opener.",
+     "ex": "Did you hear about the Hendersons? They're moving to Florida!",
+     "instead": "Do you know the news about...?"
+    },
+    {
+     "en": "This stays between us, okay?",
+     "ko": "이건 우리끼리만 알자, 알았지?",
+     "use": "Marks something as private.",
+     "ex": "This stays between us, okay? She hasn't told her family yet.",
+     "instead": "This is a secret, don't tell anybody."
+    },
+    {
+     "en": "I don't want to speak out of turn, but...",
+     "ko": "내가 나설 일은 아니지만...",
+     "use": "Signals you know it might not be your place to share.",
+     "ex": "I don't want to speak out of turn, but I think she's really struggling.",
+     "instead": "Maybe I should not say, but..."
+    },
+    {
+     "en": "Bless her heart.",
+     "ko": "에구, 딱하기도 하지. (때로 비꼼)",
+     "use": "Southern phrase. Can be sincere sympathy or a polite way to say someone is clueless. Tone tells you which.",
+     "ex": "She brought a store-bought pie and said she baked it, bless her heart.",
+     "instead": "She is a little stupid."
+    },
+    {
+     "en": "Good for her, honestly.",
+     "ko": "솔직히 잘됐지 뭐.",
+     "use": "Turns gossip supportive. Great way to stay on the nice side.",
+     "ex": "She quit her job to open a bakery at sixty? Good for her, honestly.",
+     "instead": "It is her choice."
+    },
+    {
+     "en": "I'm not one to judge, but...",
+     "ko": "내가 판단할 입장은 아니지만...",
+     "use": "Usually comes right before a judgment, which people find funny. Use it with self-awareness.",
+     "ex": "I'm not one to judge, but who wears white to someone else's wedding?",
+     "instead": "I don't judge people, however..."
+    }
+   ],
+   "tip": {
+    "title": "\"Bless her heart\" has two faces",
+    "body": "From the American South, \"Bless her heart\" can be real sympathy (\"Her dog died, bless her heart\") or a polite insult (\"She tried to parallel park for ten minutes, bless her heart\"). Listen for the tone, and use it yourself only when the meaning is clear.",
+    "ko": "'Bless her heart'는 진심 어린 동정일 수도, 정중한 비꼼일 수도 있어요. 톤으로 구분하고, 뜻이 분명할 때만 쓰세요."
+   },
+   "dialogue": {
+    "setting": "Pedicures side by side",
+    "names": {
+     "A": "Donna",
+     "B": "You"
+    },
+    "lines": [
+     [
+      "A",
+      "Did you hear about Sharon? She's dating someone she met on a cruise!",
+      "섀런 얘기 들었어? 크루즈에서 만난 사람이랑 사귄대!"
+     ],
+     [
+      "B",
+      "What? Good for her, honestly. After everything with her divorce.",
+      "뭐? 솔직히 잘됐지 뭐. 이혼하고 그 고생을 했는데."
+     ],
+     [
+      "A",
+      "Right? But this stays between us, okay? She hasn't told her kids.",
+      "그치? 근데 이건 우리끼리만 알자. 애들한테 아직 말 안 했대."
+     ],
+     [
+      "B",
+      "My lips are sealed.",
+      "입 꾹 다물게."
+     ],
+     [
+      "A",
+      "And I'm not one to judge, but he's sixty-eight and drives a red convertible.",
+      "그리고 내가 판단할 입장은 아니지만, 그 남자 예순여덟인데 빨간 오픈카 몰고 다닌대."
+     ],
+     [
+      "B",
+      "Ha! Bless his heart.",
+      "하! 에구, 귀엽네."
+     ],
+     [
+      "A",
+      "I don't want to speak out of turn, but I think she's really happy.",
+      "내가 나설 일은 아니지만, 섀런 진짜 행복한 것 같아."
+     ],
+     [
+      "B",
+      "Then that's all that matters.",
+      "그럼 그걸로 된 거지."
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "\"She wore heels to the hike, bless her heart.\" The speaker probably means:",
+     "options": [
+      "She's a little clueless.",
+      "I feel deep sympathy.",
+      "I admire her."
+     ],
+     "answer": 0,
+     "why": "Here it's a gentle dig, not real sympathy."
+    },
+    {
+     "q": "A friend shares private news about someone. To show you'll keep it secret:",
+     "options": [
+      "My lips are sealed.",
+      "I will keep the information.",
+      "No problem, I tell nobody maybe."
+     ],
+     "answer": 0,
+     "why": "Classic, warm, natural."
+    },
+    {
+     "q": "The best way to keep gossip on the kind side:",
+     "options": [
+      "Good for her, honestly.",
+      "I always knew she was like that.",
+      "What a mess."
+     ],
+     "answer": 0,
+     "why": "Supportive endings keep you the friend people trust."
+    },
+    {
+     "q": "\"I'm not one to judge, but...\" usually comes before:",
+     "options": [
+      "A judgment",
+      "A compliment",
+      "A question"
+     ],
+     "answer": 0,
+     "why": "That's the joke. Natives know it."
+    }
+   ],
+   "speak": [
+    {
+     "prompt": "Tell a friend that a neighbor is moving away, starting with a natural opener.",
+     "promptKo": "이웃이 이사 간다는 소식을 자연스러운 첫마디로 시작해 전해 보세요.",
+     "sample": "Did you hear about the Parkers? They sold the house. They're moving to be near the grandkids."
+    },
+    {
+     "prompt": "A friend tells you a mutual friend went back to college at 55. Respond supportively.",
+     "promptKo": "친구가 공통 친구가 55세에 대학에 다시 갔다고 해요. 응원하는 반응을 해 보세요.",
+     "sample": "Seriously? Good for her, honestly. I could never!"
+    },
+    {
+     "prompt": "Share something private and ask your friend to keep it to herself.",
+     "promptKo": "비밀 이야기를 하고 친구에게 비밀을 지켜 달라고 해 보세요.",
+     "sample": "Okay, this stays between us, okay? My sister is thinking about moving in with us."
+    }
+   ]
+  },
+  {
+   "title": "Group texts",
+   "titleKo": "단톡방·문자 대화",
+   "scene": "So much of friendship now happens by text. Short replies can sound warm or cold, and a few common phrases make group chats feel easy.",
+   "sceneKo": "요즘 우정의 많은 부분이 문자로 이뤄져요. 짧은 답장이 따뜻하게도 차갑게도 들릴 수 있고, 몇 가지 표현만 알면 단톡방이 편해져요.",
+   "phrases": [
+    {
+     "en": "Sorry, just seeing this!",
+     "ko": "미안, 이제 봤어!",
+     "use": "The standard, guilt-free opener for a late reply.",
+     "ex": "Sorry, just seeing this! Yes, Saturday works for me.",
+     "instead": "Sorry for my late reply."
+    },
+    {
+     "en": "Running ten minutes late!",
+     "ko": "10분 늦어!",
+     "use": "Short and friendly. No long apology needed.",
+     "ex": "Running ten minutes late! Order me an iced tea?",
+     "instead": "I am sorry, I will arrive late by ten minutes."
+    },
+    {
+     "en": "Count me in!",
+     "ko": "나도 낄래!",
+     "use": "Joining plans in the group chat.",
+     "ex": "Brunch Sunday? Count me in!",
+     "instead": "I will attend."
+    },
+    {
+     "en": "Can't make it this time, have fun!",
+     "ko": "이번엔 못 가, 재밌게 놀아!",
+     "use": "A warm group-chat no. The 'have fun' matters.",
+     "ex": "Can't make it this time, have fun! Send pictures!",
+     "instead": "I can't come."
+    },
+    {
+     "en": "Haha, I'm dying.",
+     "ko": "ㅋㅋㅋ 웃겨 죽겠다.",
+     "use": "Something is hilarious. Very common in texts.",
+     "ex": "That picture of your dog in the Santa hat. I'm dying.",
+     "instead": "That is very funny."
+    },
+    {
+     "en": "Ok! / Sounds good!",
+     "ko": "응! / 좋아!",
+     "use": "Add an exclamation point. A bare 'K.' can read as annoyed.",
+     "ex": "Sounds good! See you at six.",
+     "instead": "K."
+    }
+   ],
+   "tip": {
+    "title": "Punctuation has a tone",
+    "body": "In American texting, \"Ok.\" with a period can feel cold, and \"K.\" can feel irritated. \"Ok!\" or \"Sounds good!\" feels friendly. Tapping a heart (\"Loved\") on a message is a normal way to say \"got it, thanks\" without writing.",
+    "ko": "미국 문자에서 'Ok.'처럼 마침표를 찍으면 차갑게, 'K.'는 짜증 난 것처럼 느껴질 수 있어요. 'Ok!'나 'Sounds good!'이 친근해요. 하트 반응도 '확인, 고마워'라는 뜻으로 자주 써요."
+   },
+   "dialogue": {
+    "setting": "The \"Walking Ladies\" group chat (read aloud)",
+    "names": {
+     "A": "Julie",
+     "B": "You"
+    },
+    "lines": [
+     [
+      "A",
+      "Walk tomorrow at eight? Weather looks perfect.",
+      "내일 8시에 걸을래? 날씨 완벽해 보여."
+     ],
+     [
+      "B",
+      "Count me in! Same spot?",
+      "나도 갈래! 같은 장소?"
+     ],
+     [
+      "A",
+      "Yep, by the fountain. Debbie says she can't make it.",
+      "응, 분수대 옆. 데비는 못 온대."
+     ],
+     [
+      "B",
+      "Aw, we'll miss her. Sounds good!",
+      "아쉽다. 좋아!"
+     ],
+     [
+      "A",
+      "Also, did you see Patty's photo of her cat in a sweater?",
+      "그리고 패티가 올린 스웨터 입은 고양이 사진 봤어?"
+     ],
+     [
+      "B",
+      "Haha, I'm dying. That cat looks so offended.",
+      "ㅋㅋㅋ 웃겨 죽겠다. 고양이 표정이 완전 기분 나빠 보여."
+     ],
+     [
+      "A",
+      "Haha! Okay, see you at eight.",
+      "하! 그럼 8시에 봐."
+     ],
+     [
+      "B",
+      "Running five minutes late, start without me!",
+      "5분 늦어, 먼저 시작해!"
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which text reply could sound annoyed?",
+     "options": [
+      "K.",
+      "Ok!",
+      "Sounds good!"
+     ],
+     "answer": 0,
+     "why": "A bare 'K.' can read as cold or irritated."
+    },
+    {
+     "q": "You missed a text from yesterday. A natural start:",
+     "options": [
+      "Sorry, just seeing this!",
+      "I apologize for the delay in my response.",
+      "Why did you text me?"
+     ],
+     "answer": 0,
+     "why": "Light, no big apology needed."
+    },
+    {
+     "q": "Declining a group invite warmly:",
+     "options": [
+      "Can't make it this time, have fun!",
+      "No.",
+      "I am not available."
+     ],
+     "answer": 0,
+     "why": "'Have fun' keeps it friendly."
+    },
+    {
+     "q": "\"I'm dying\" in a text usually means:",
+     "options": [
+      "That's hilarious.",
+      "I'm sick.",
+      "I'm tired."
+     ],
+     "answer": 0,
+     "why": "Laughing so hard you're 'dying.'"
+    }
+   ],
+   "speak": [
+    {
+     "prompt": "Text the group that you'll join Friday's dinner.",
+     "promptKo": "단톡방에 금요일 저녁 모임에 간다고 문자해 보세요.",
+     "sample": "Count me in! What time are we thinking?"
+    },
+    {
+     "prompt": "Reply to a message you saw three hours late, and say yes to the plan.",
+     "promptKo": "세 시간 늦게 본 메시지에 답하고, 약속에 찬성해 보세요.",
+     "sample": "Sorry, just seeing this! Yes, Tuesday works great for me."
+    },
+    {
+     "prompt": "Tell the group you can't come to the movie night, warmly.",
+     "promptKo": "영화의 밤에 못 간다고 단톡방에 따뜻하게 말해 보세요.",
+     "sample": "Can't make it this time, have fun! Tell me if it's any good."
+    }
+   ]
+  },
+  {
+   "title": "Small grammar habits",
+   "titleKo": "굳어 버린 작은 문법 습관",
+   "scene": "After many years of fluent English, a few tiny habits can stick because they never block understanding. These six are very common among Korean speakers, and fixing them makes a big difference.",
+   "sceneKo": "오랫동안 영어를 잘 써도, 의사소통에 지장이 없는 작은 습관은 굳어 버릴 수 있어요. 한국어 화자에게 아주 흔한 여섯 가지를 고치면 확 달라져요.",
+   "phrases": [
+    {
+     "en": "I'm going home.",
+     "ko": "나 집에 가. ('to' 없음)",
+     "use": "No 'to' before home, here, there, downtown, or upstairs.",
+     "ex": "I'm exhausted. I'm going home after this.",
+     "instead": "I'm going to home."
+    },
+    {
+     "en": "Let's discuss it.",
+     "ko": "그거 얘기해 보자. ('about' 없음)",
+     "use": "Discuss takes no 'about.' Also: 'Let's talk about it.'",
+     "ex": "Let's discuss it over lunch.",
+     "instead": "Let's discuss about it."
+    },
+    {
+     "en": "She married a dentist.",
+     "ko": "그녀는 치과의사와 결혼했어. ('with' 없음)",
+     "use": "Marry someone. Or: 'She got married to a dentist.'",
+     "ex": "Her daughter married a dentist from Ohio.",
+     "instead": "She married with a dentist."
+    },
+    {
+     "en": "Can you explain it to me?",
+     "ko": "나한테 설명해 줄래? ('to me' 필요)",
+     "use": "Explain something TO someone.",
+     "ex": "I don't get this new phone. Can you explain it to me?",
+     "instead": "Can you explain me?"
+    },
+    {
+     "en": "I still haven't seen it.",
+     "ko": "아직 못 봤어.",
+     "use": "'Until now' sounds like it just ended. Use 'still' or 'so far.'",
+     "ex": "Everyone's talking about that show, and I still haven't seen it.",
+     "instead": "Until now, I didn't see it."
+    },
+    {
+     "en": "It was so much fun!",
+     "ko": "정말 재밌었어!",
+     "use": "'Fun' is about enjoyment. 'Funny' means it made you laugh.",
+     "ex": "Thanks for the party. It was so much fun!",
+     "instead": "The party was so funny."
+    }
+   ],
+   "tip": {
+    "title": "One fix at a time",
+    "body": "Friends understand you, so nobody will flag these. Pick one habit this week and say the correct version on purpose three times a day. Your ear will start catching it on its own.",
+    "ko": "친구들은 알아들으니까 지적하지 않아요. 이번 주 하나를 골라 하루 세 번 의식적으로 바르게 말해 보세요. 귀가 저절로 잡아내기 시작할 거예요."
+   },
+   "dialogue": {
+    "setting": "Leaving a friend's birthday party",
+    "names": {
+     "A": "Sharon",
+     "B": "You"
+    },
+    "lines": [
+     [
+      "B",
+      "Thank you so much, Sharon. It was so much fun!",
+      "섀런, 정말 고마워. 너무 재밌었어!"
+     ],
+     [
+      "A",
+      "Oh, I'm so glad you came. Are you heading home?",
+      "와 줘서 너무 좋았어. 집에 가는 거야?"
+     ],
+     [
+      "B",
+      "Yes, I'm going home. Early morning tomorrow.",
+      "응, 집에 가. 내일 아침 일찍 일어나야 해."
+     ],
+     [
+      "A",
+      "Hey, did you ever meet my niece? She married a dentist from Ohio.",
+      "참, 내 조카 만나 봤어? 오하이오 출신 치과의사랑 결혼했어."
+     ],
+     [
+      "B",
+      "I still haven't met her! Next time.",
+      "아직 못 만났어! 다음에."
+     ],
+     [
+      "A",
+      "Also, can you explain that pickleball scoring to me sometime? I'm so lost.",
+      "그리고 언제 피클볼 점수 계산법 좀 설명해 줄래? 하나도 모르겠어."
+     ],
+     [
+      "B",
+      "Ha, sure. Let's discuss it over coffee. It's easier than it looks.",
+      "하, 물론이지. 커피 마시면서 얘기하자. 보기보다 쉬워."
+     ],
+     [
+      "A",
+      "Deal. Drive safe!",
+      "좋아. 조심히 가!"
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which is correct?",
+     "options": [
+      "I'm going home.",
+      "I'm going to home.",
+      "I'm going at home."
+     ],
+     "answer": 0,
+     "why": "No preposition before 'home' with go."
+    },
+    {
+     "q": "Which is correct?",
+     "options": [
+      "We discussed the trip.",
+      "We discussed about the trip.",
+      "We discussed on the trip."
+     ],
+     "answer": 0,
+     "why": "Discuss takes a direct object."
+    },
+    {
+     "q": "The party was very enjoyable. You say:",
+     "options": [
+      "It was so much fun!",
+      "It was so funny!",
+      "It was very funny time!"
+     ],
+     "answer": 0,
+     "why": "Funny = made you laugh. Fun = enjoyable."
+    },
+    {
+     "q": "You haven't tried the new restaurant yet:",
+     "options": [
+      "I still haven't tried it.",
+      "Until now, I didn't try it.",
+      "Until now I haven't try."
+     ],
+     "answer": 0,
+     "why": "'Still haven't' is the natural form."
+    }
+   ],
+   "speak": [
+    {
+     "prompt": "Tell your friend you're leaving the mall and going home.",
+     "promptKo": "쇼핑몰에서 나와 집에 간다고 친구에게 말해 보세요.",
+     "sample": "I'm done shopping. I'm going home to put my feet up."
+    },
+    {
+     "prompt": "Ask your friend to explain how her new air fryer works.",
+     "promptKo": "친구에게 새 에어프라이어 사용법을 설명해 달라고 해 보세요.",
+     "sample": "Can you explain it to me? Mine just sits on the counter."
+    },
+    {
+     "prompt": "Tell a friend you haven't watched the movie everyone recommends.",
+     "promptKo": "다들 추천하는 영화를 아직 안 봤다고 말해 보세요.",
+     "sample": "I still haven't seen it! No spoilers, please."
+    }
+   ]
+  },
+  {
+   "title": "Hosting and visiting",
+   "titleKo": "손님 초대하고 방문하기",
+   "scene": "A dinner party at your house, or at a friend's. There's a little script Americans follow on both sides, from arriving to leaving.",
+   "sceneKo": "우리 집이나 친구 집에서 하는 저녁 모임. 도착부터 떠날 때까지 미국인들이 양쪽에서 따르는 작은 대본이 있어요.",
+   "phrases": [
+    {
+     "en": "Can I bring anything?",
+     "ko": "뭐 가져갈까?",
+     "use": "Guests always ask this. It's expected.",
+     "ex": "I'd love to come! Can I bring anything?",
+     "instead": "What should I prepare for you?"
+    },
+    {
+     "en": "Just bring yourself!",
+     "ko": "그냥 몸만 와!",
+     "use": "The host's polite answer. Most guests still bring a bottle of wine or flowers.",
+     "ex": "Oh, don't worry about it. Just bring yourself!",
+     "instead": "You don't need to bring."
+    },
+    {
+     "en": "Make yourself at home.",
+     "ko": "편하게 있어.",
+     "use": "Welcomes guests to relax.",
+     "ex": "Come in, come in! Make yourself at home.",
+     "instead": "Please be comfortable in my house."
+    },
+    {
+     "en": "Help yourself!",
+     "ko": "마음껏 먹어!",
+     "use": "Invites guests to take food or drinks without asking.",
+     "ex": "Drinks are in the fridge. Help yourself!",
+     "instead": "Please eat as you want."
+    },
+    {
+     "en": "Thanks so much for having us.",
+     "ko": "초대해 줘서 정말 고마워.",
+     "use": "What guests say when leaving. 'Having us' = hosting us.",
+     "ex": "Dinner was incredible. Thanks so much for having us.",
+     "instead": "Thank you for inviting us to your house."
+    },
+    {
+     "en": "We should probably get going.",
+     "ko": "우리 이제 슬슬 가야겠다.",
+     "use": "The polite first signal that guests are leaving. The goodbye takes another ten minutes.",
+     "ex": "Oh wow, it's ten already. We should probably get going.",
+     "instead": "We will leave now."
+    }
+   ],
+   "tip": {
+    "title": "Arrive a little late, leave in stages",
+    "body": "For a dinner at someone's house, arriving five to ten minutes after the stated time is normal. Never early. Leaving happens in stages: \"We should probably get going\" → standing up → chatting at the door → \"Thanks so much for having us!\"",
+    "ko": "집 저녁 초대는 정시보다 5~10분 늦게 도착하는 게 보통이에요. 일찍 가면 안 돼요. 떠날 때는 단계적으로: 'We should get going' → 일어서기 → 문 앞 수다 → 'Thanks for having us!'"
+   },
+   "dialogue": {
+    "setting": "Arriving at, then leaving, a friend's dinner party",
+    "names": {
+     "A": "Mary",
+     "B": "You"
+    },
+    "lines": [
+     [
+      "A",
+      "Hi! Come in, come in! Make yourself at home.",
+      "안녕! 들어와, 들어와! 편하게 있어."
+     ],
+     [
+      "B",
+      "Thank you! I know you said just bring yourself, but I couldn't come empty-handed.",
+      "고마워! 몸만 오라고 했지만 빈손으로 올 수가 없더라."
+     ],
+     [
+      "A",
+      "Oh, you didn't have to! I love this wine. Appetizers are in the kitchen, help yourself!",
+      "어머, 안 그래도 되는데! 이 와인 좋아해. 애피타이저는 부엌에 있어, 마음껏 먹어!"
+     ],
+     [
+      "B",
+      "Everything smells amazing. What's in the oven?",
+      "냄새 너무 좋다. 오븐에 뭐 있어?"
+     ],
+     [
+      "A",
+      "Pot roast. My grandmother's recipe.",
+      "포트 로스트. 할머니 레시피야."
+     ],
+     [
+      "B",
+      "Okay, wow. It's almost eleven. We should probably get going.",
+      "어머, 벌써 11시가 다 됐네. 우리 이제 슬슬 가야겠다."
+     ],
+     [
+      "A",
+      "Already? Let me wrap up some leftovers for you.",
+      "벌써? 남은 거 좀 싸 줄게."
+     ],
+     [
+      "B",
+      "You're the best. Thanks so much for having us. Next time is at our place!",
+      "최고야. 초대해 줘서 정말 고마워. 다음엔 우리 집에서 하자!"
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The host says \"Just bring yourself!\" Most Americans:",
+     "options": [
+      "Still bring something small, like wine or flowers",
+      "Bring nothing at all",
+      "Bring a big main dish"
+     ],
+     "answer": 0,
+     "why": "A small gift is the norm."
+    },
+    {
+     "q": "Dinner is at 6:30. A good arrival time:",
+     "options": [
+      "6:35 to 6:40",
+      "6:00",
+      "8:00"
+     ],
+     "answer": 0,
+     "why": "Early catches the host unready. Very late is rude."
+    },
+    {
+     "q": "Leaving a party, you say:",
+     "options": [
+      "Thanks so much for having us.",
+      "Thanks for the invitation letter.",
+      "Okay, bye."
+     ],
+     "answer": 0,
+     "why": "'Having us' = hosting us."
+    },
+    {
+     "q": "\"Help yourself\" means:",
+     "options": [
+      "Take what you want, no need to ask.",
+      "Do it yourself, I won't help.",
+      "Please help in the kitchen."
+     ],
+     "answer": 0,
+     "why": "A warm invitation to serve yourself."
+    }
+   ],
+   "speak": [
+    {
+     "prompt": "A friend invites you to a barbecue. Accept and ask about bringing something.",
+     "promptKo": "친구가 바비큐에 초대해요. 수락하고 뭘 가져갈지 물어보세요.",
+     "sample": "I'd love to! Can I bring anything? A salad, maybe?"
+    },
+    {
+     "prompt": "Welcome guests into your home.",
+     "promptKo": "손님을 집에 맞이해 보세요.",
+     "sample": "Come on in! Make yourselves at home. Drinks are in the kitchen, help yourself."
+    },
+    {
+     "prompt": "Start leaving a dinner party politely.",
+     "promptKo": "저녁 모임에서 정중하게 일어나기 시작해 보세요.",
+     "sample": "This was so lovely. We should probably get going, but thanks so much for having us!"
+    }
+   ]
+  },
+  {
+   "title": "Caring for aging parents",
+   "titleKo": "연로한 부모님 돌보는 이야기",
+   "scene": "Many friends in their 50s are caring for parents while still helping their own kids. These conversations need warmth and the right words.",
+   "sceneKo": "50대 친구들 중 많은 이가 자녀를 돕는 동시에 부모님을 돌보고 있어요. 이런 대화에는 따뜻함과 적절한 말이 필요해요.",
+   "phrases": [
+    {
+     "en": "My mom's been going downhill.",
+     "ko": "엄마 건강이 점점 안 좋아지셔.",
+     "use": "Gradually getting worse. Gentle but honest.",
+     "ex": "My mom's been going downhill since her fall in March.",
+     "instead": "My mother's health is decreasing."
+    },
+    {
+     "en": "We're looking into assisted living.",
+     "ko": "요양 시설을 알아보고 있어.",
+     "use": "'Looking into' = researching options. Assisted living = senior housing with daily help.",
+     "ex": "She can't be alone anymore, so we're looking into assisted living.",
+     "instead": "We are searching for a nursing house."
+    },
+    {
+     "en": "I'm stretched so thin.",
+     "ko": "몸이 열 개라도 모자라.",
+     "use": "Too many responsibilities pulling at you.",
+     "ex": "Between my dad and the grandkids, I'm stretched so thin.",
+     "instead": "I have too much to do."
+    },
+    {
+     "en": "It's a lot.",
+     "ko": "진짜 힘들겠다. / 감당하기 벅차지.",
+     "use": "A simple, powerful validation. Says 'I see how heavy this is.'",
+     "ex": "Doctor's appointments every week? That's a lot.",
+     "instead": "That is very difficult work."
+    },
+    {
+     "en": "You have to put your own oxygen mask on first.",
+     "ko": "너부터 챙겨야 해.",
+     "use": "From airplane safety talks. Means take care of yourself so you can care for others.",
+     "ex": "Take the weekend off. You have to put your own oxygen mask on first.",
+     "instead": "You must care for yourself."
+    },
+    {
+     "en": "Take it one day at a time.",
+     "ko": "하루하루 버텨 나가.",
+     "use": "Encouragement when the future feels overwhelming.",
+     "ex": "You don't have to figure it all out today. Take it one day at a time.",
+     "instead": "Don't think about the future too much."
+    }
+   ],
+   "tip": {
+    "title": "\"The sandwich generation\"",
+    "body": "Americans call people caring for both parents and children \"the sandwich generation.\" Saying \"Ugh, the sandwich years\" with a friend can be an instant bond. It shows you understand without needing details.",
+    "ko": "부모와 자녀를 동시에 돌보는 세대를 미국에서는 'the sandwich generation'이라고 해요. 친구에게 'Ugh, the sandwich years'라고 하면 자세히 말하지 않아도 바로 통해요."
+   },
+   "dialogue": {
+    "setting": "A walk after church",
+    "names": {
+     "A": "Nancy",
+     "B": "You"
+    },
+    "lines": [
+     [
+      "B",
+      "How's your dad doing?",
+      "아버님은 좀 어떠셔?"
+     ],
+     [
+      "A",
+      "Honestly, he's been going downhill. He forgot to turn off the stove twice last week.",
+      "솔직히 점점 안 좋아지셔. 지난주에 가스 불을 두 번이나 안 끄셨어."
+     ],
+     [
+      "B",
+      "Oh, Nancy. That's a lot.",
+      "어머, 낸시. 정말 힘들겠다."
+     ],
+     [
+      "A",
+      "We're looking into assisted living, but he's fighting it.",
+      "요양 시설을 알아보고 있는데, 아버지가 반대하셔."
+     ],
+     [
+      "B",
+      "That's so hard. And you're still watching the grandkids on Tuesdays?",
+      "너무 힘들겠다. 그리고 아직 화요일마다 손주들 봐 주지?"
+     ],
+     [
+      "A",
+      "Yep. I'm stretched so thin. The sandwich years, right?",
+      "응. 몸이 열 개라도 모자라. 샌드위치 세대잖아."
+     ],
+     [
+      "B",
+      "Ugh, I know. Promise me you'll take Saturday off. You have to put your own oxygen mask on first.",
+      "어휴, 알지. 토요일엔 꼭 쉰다고 약속해. 너부터 챙겨야 해."
+     ],
+     [
+      "A",
+      "I'll try. One day at a time.",
+      "노력해 볼게. 하루하루."
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "A friend lists everything she's handling for her mother. The simplest validating reply:",
+     "options": [
+      "That's a lot.",
+      "You should hire someone.",
+      "My mom is fine."
+     ],
+     "answer": 0,
+     "why": "Short validation beats advice or comparisons."
+    },
+    {
+     "q": "\"Put your own oxygen mask on first\" means:",
+     "options": [
+      "Take care of yourself so you can help others.",
+      "Wear a mask on planes.",
+      "Don't help anyone."
+     ],
+     "answer": 0,
+     "why": "From airline safety instructions."
+    },
+    {
+     "q": "\"We're looking into assisted living\" means:",
+     "options": [
+      "Researching senior housing options",
+      "Already moved her",
+      "Living with her"
+     ],
+     "answer": 0,
+     "why": "Looking into = exploring options."
+    },
+    {
+     "q": "\"I'm stretched so thin\" means:",
+     "options": [
+      "Too many responsibilities",
+      "I've lost weight",
+      "I'm doing yoga"
+     ],
+     "answer": 0,
+     "why": "Pulled in too many directions."
+    }
+   ],
+   "speak": [
+    {
+     "prompt": "Ask a friend about her elderly mother, gently.",
+     "promptKo": "친구에게 연로하신 어머니 안부를 조심스럽게 물어보세요.",
+     "sample": "How's your mom doing these days? Is she still in her own place?"
+    },
+    {
+     "prompt": "Tell a friend you're overwhelmed caring for your father and helping your daughter.",
+     "promptKo": "아버지를 돌보고 딸을 도우면서 벅차다고 친구에게 말해 보세요.",
+     "sample": "Between my dad's appointments and helping my daughter with the baby, I'm stretched so thin."
+    },
+    {
+     "prompt": "Encourage an exhausted friend to take a break.",
+     "promptKo": "지친 친구에게 좀 쉬라고 격려해 보세요.",
+     "sample": "Please take a day for yourself. You have to put your own oxygen mask on first."
+    }
+   ]
+  },
+  {
+   "title": "Tone and sarcasm",
+   "titleKo": "말투와 반어법",
+   "scene": "In American English, the same words can mean the opposite depending on tone. Catching sarcasm, and using a little yourself, is one of the last steps to native-level fluency.",
+   "sceneKo": "미국 영어에서는 같은 말도 톤에 따라 정반대 뜻이 돼요. 반어법을 알아듣고 살짝 써 보는 건 원어민 수준으로 가는 마지막 단계 중 하나예요.",
+   "phrases": [
+    {
+     "en": "Oh, great.",
+     "ko": "아, 잘됐네. (= 망했다)",
+     "use": "Flat or falling tone = bad news. Bright tone = real happiness.",
+     "ex": "The flight's delayed three hours? Oh, great.",
+     "instead": "This is a bad situation."
+    },
+    {
+     "en": "Well, that's one way to do it.",
+     "ko": "뭐, 그것도 방법이긴 하네.",
+     "use": "Polite sarcasm about an odd choice.",
+     "ex": "He fixed the leak with duct tape? Well, that's one way to do it.",
+     "instead": "That is a strange method."
+    },
+    {
+     "en": "Could this day get any better?",
+     "ko": "오늘 진짜 대단한 날이다. (반어)",
+     "use": "Said when things keep going wrong.",
+     "ex": "I spilled coffee on my white pants, and now it's raining. Could this day get any better?",
+     "instead": "Today is a very bad day."
+    },
+    {
+     "en": "Yeah, right.",
+     "ko": "퍽이나. / 설마.",
+     "use": "Means 'I don't believe that at all.' Two positives make a negative!",
+     "ex": "\"He says he'll clean the garage this weekend.\" \"Yeah, right.\"",
+     "instead": "I don't believe it."
+    },
+    {
+     "en": "Thanks a lot.",
+     "ko": "아주 고맙네. (반어)",
+     "use": "Sarcastic when someone causes a problem. Sincere with a warm tone.",
+     "ex": "You told my husband about the shoes? Thanks a lot.",
+     "instead": "You made a problem for me."
+    },
+    {
+     "en": "Just kidding!",
+     "ko": "농담이야!",
+     "use": "Clears up sarcasm when someone takes you seriously. Some people say 'Kidding!'",
+     "ex": "I'm never cooking again. Just kidding! Who wants pie?",
+     "instead": "It was a joke, I didn't mean it."
+    }
+   ],
+   "tip": {
+    "title": "Listen to the melody",
+    "body": "Sincere \"Great!\" goes up with energy. Sarcastic \"Great.\" is flat and drops at the end, often with a pause or a sigh. If you're not sure someone was joking, a playful \"Wait, are you serious?\" is a safe check.",
+    "ko": "진심의 'Great!'는 올라가고 활기차요. 반어의 'Great.'는 평평하고 끝이 떨어지며, 종종 한숨이 따라와요. 농담인지 모르겠으면 'Wait, are you serious?'로 확인하세요."
+   },
+   "dialogue": {
+    "setting": "A frustrating morning, by phone",
+    "names": {
+     "A": "Pam",
+     "B": "You"
+    },
+    "lines": [
+     [
+      "A",
+      "So the plumber can't come until Monday.",
+      "배관공이 월요일에나 올 수 있대."
+     ],
+     [
+      "B",
+      "Oh, great. And your kitchen sink is still leaking?",
+      "아, 잘됐네. 그럼 부엌 싱크대 아직 새는 거야?"
+     ],
+     [
+      "A",
+      "Yep. Rick put a bucket under it and called it 'fixed.'",
+      "응. 릭이 밑에 양동이 하나 놓고 '고쳤대.'"
+     ],
+     [
+      "B",
+      "Well, that's one way to do it.",
+      "뭐, 그것도 방법이긴 하네."
+     ],
+     [
+      "A",
+      "And he says he'll learn to fix it himself on YouTube.",
+      "그리고 유튜브 보고 직접 고치는 법 배우겠대."
+     ],
+     [
+      "B",
+      "Yeah, right. Like the ceiling fan?",
+      "퍽이나. 그 천장 선풍기처럼?"
+     ],
+     [
+      "A",
+      "Don't remind me. Oh, and I just dropped my phone in the bucket.",
+      "말도 마. 아, 그리고 방금 폰을 양동이에 빠뜨렸어."
+     ],
+     [
+      "B",
+      "Could this day get any better? Come over, I'll make you lunch.",
+      "오늘 진짜 대단한 날이다. 우리 집 와, 점심 해 줄게."
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Your friend says \"Oh, great\" in a flat voice after hearing her car needs new brakes. She feels:",
+     "options": [
+      "Annoyed",
+      "Happy",
+      "Excited"
+     ],
+     "answer": 0,
+     "why": "Flat, falling tone = sarcasm."
+    },
+    {
+     "q": "\"Yeah, right\" means:",
+     "options": [
+      "I don't believe it.",
+      "Yes, that's correct.",
+      "Turn right."
+     ],
+     "answer": 0,
+     "why": "Two positive words, negative meaning."
+    },
+    {
+     "q": "Someone takes your joke seriously and looks hurt. You say:",
+     "options": [
+      "Just kidding! I didn't mean it.",
+      "Yeah, right.",
+      "Thanks a lot."
+     ],
+     "answer": 0,
+     "why": "Clear it up quickly and warmly."
+    },
+    {
+     "q": "Your husband assembled a bookshelf upside down. You say, smiling:",
+     "options": [
+      "Well, that's one way to do it.",
+      "You are wrong.",
+      "Great job, perfect!"
+     ],
+     "answer": 0,
+     "why": "Gentle, funny sarcasm without being harsh."
+    }
+   ],
+   "speak": [
+    {
+     "prompt": "You just found out your flight is canceled. React sarcastically.",
+     "promptKo": "비행기가 취소됐다는 걸 방금 알았어요. 반어적으로 반응해 보세요.",
+     "sample": "Oh, great. Just what I needed today."
+    },
+    {
+     "prompt": "A friend says her teenage grandson promised to clean his room. Express doubt playfully.",
+     "promptKo": "친구가 십대 손자가 방 청소하겠다고 약속했대요. 장난스럽게 의심해 보세요.",
+     "sample": "Yeah, right. I'll believe it when I see it."
+    },
+    {
+     "prompt": "Make a sarcastic joke, then clear it up.",
+     "promptKo": "반어적인 농담을 하고 바로 풀어 주세요.",
+     "sample": "I'm never hosting Thanksgiving again. Just kidding! Same time next year?"
+    }
+   ]
+  }
+ ]
+}
